@@ -1,0 +1,8 @@
+/* Avisos del dictado que salen en la píldora (P5F3b) (en) */
+"dictation.err.disk" = "Couldn't save the audio: check the disk space";
+"dictation.err.mic" = "Couldn't open the microphone";
+"dictation.err.queueFull" = "Queue full: the audio stays in the Library";
+"dictation.err.busy" = "Busy: the audio stays in the Library";
+"dictation.err.clipboard" = "Your clipboard is too large to save: I didn't paste so as not to lose it. The dictation is in the Library";
+"dictation.err.paste" = "Couldn't paste";
+"dictation.retrying" = "Restarting the engine…";

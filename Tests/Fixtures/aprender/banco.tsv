@@ -1,0 +1,62 @@
+# Banco de 60 pares inventados (nada del usuario): idioma, clase, texto pegado, texto corregido, lo que debe enseñar (malo>bueno;…) o «-».
+# Clase «ensena»: El usuario corrige un nombre o término mal oído. Clase «no»: reescribe, cambia de idea, traduce, puntúa, cambia una cifra o borra.
+es	ensena	dile a esca las que revise el contrato	dile a Scalas que revise el contrato	esca las>Scalas
+es	ensena	abre el proyecto brisa montes esta tarde	abre el proyecto BrisaMontes esta tarde	brisa montes>BrisaMontes
+es	ensena	mándale el presupuesto a Quintarola mañana	mándale el presupuesto a Quintarolo mañana	Quintarola>Quintarolo
+es	ensena	la reunión con Trasmar es el jueves	la reunión con Trasmare es el jueves	Trasmar>Trasmare
+es	ensena	habla con Brizal sobre la factura	habla con Brisal sobre la factura	Brizal>Brisal
+es	ensena	usa el modelo Quen para limpiar el texto	usa el modelo Qwen para limpiar el texto	Quen>Qwen
+es	ensena	contrata a Mazucato para el análisis	contrata a Mazzucato para el análisis	Mazucato>Mazzucato
+es	ensena	el servidor corre en Hetsner desde enero	el servidor corre en Hetzner desde enero	Hetsner>Hetzner
+es	ensena	revisa el repositorio de sky wisper hoy	revisa el repositorio de SkyWhisper hoy	sky wisper>SkyWhisper
+es	ensena	agéndame con Federico Pellicerri el lunes	agéndame con Federico Pellizzeri el lunes	Pellicerri>Pellizzeri
+es	ensena	pásame la cuenta de Quiraflo cuando puedas	pásame la cuenta de Quiraflyo cuando puedas	Quiraflo>Quiraflyo
+es	ensena	despliega la web en Versel esta noche	despliega la web en Vercel esta noche	Versel>Vercel
+it	ensena	scrivi a Brambila di mandare il file	scrivi a Brambilla di mandare il file	Brambila>Brambilla
+it	ensena	apri il progetto Skuola oggi pomeriggio	apri il progetto Skool oggi pomeriggio	Skuola>Skool
+it	ensena	chiedi a Zanotteli di richiamarmi	chiedi a Zanotelli di richiamarmi	Zanotteli>Zanotelli
+it	ensena	usa Antropic per scrivere la bozza	usa Anthropic per scrivere la bozza	Antropic>Anthropic
+it	ensena	il contratto con Tramare si firma domani	il contratto con Trasmare si firma domani	Tramare>Trasmare
+it	ensena	domani chiamo Calderolli per il preventivo	domani chiamo Calderoli per il preventivo	Calderolli>Calderoli
+it	ensena	controlla il server su Hetzer stasera	controlla il server su Hetzner stasera	Hetzer>Hetzner
+it	ensena	dillo a Quintaroli prima di venerdì	dillo a Quintarolo prima di venerdì	Quintaroli>Quintarolo
+it	ensena	il ticket è su Giraa da ieri	il ticket è su Jira da ieri	Giraa>Jira
+en	ensena	deploy it on cooper netties this week	deploy it on Kubernetes this week	cooper netties>Kubernetes
+en	ensena	we host the site on Versell now	we host the site on Vercel now	Versell>Vercel
+en	ensena	install whisper kit before the demo	install WhisperKit before the demo	whisper kit>WhisperKit
+en	ensena	the database lives in super base today	the database lives in Supabase today	super base>Supabase
+en	ensena	ping Tarun Kowshik about the invoice	ping Tarun Kaushik about the invoice	Kowshik>Kaushik
+en	ensena	the Quadrant index is slow again	the Qdrant index is slow again	Quadrant>Qdrant
+en	ensena	open deepseek and run the test	open DeepSeek and run the test	deepseek>DeepSeek
+en	ensena	talk to Anthropik support tomorrow	talk to Anthropic support tomorrow	Anthropik>Anthropic
+en	ensena	update the tail scale policy tonight	update the Tailscale policy tonight	tail scale>Tailscale
+es	no	dile a Marta que revise el contrato	dile a Zoltan que revise el contrato	-
+es	no	mándale el presupuesto a Pedro mañana	mándale el presupuesto a Quillota mañana	-
+es	no	reserva la mesa para el viernes con Lucía	reserva la mesa para el viernes con Mirkovic	-
+es	no	habla con Juan sobre la factura de marzo	habla con Trandel sobre la factura de marzo	-
+it	no	scrivi a Paolo di mandare il file	scrivi a Mirkovic di mandare il file	-
+it	no	chiama Sara domani mattina	chiama Trandel domani mattina	-
+it	no	apri il progetto Nuvola oggi pomeriggio	apri il progetto Vexor oggi pomeriggio	-
+it	no	chiedi a Giulia di richiamarmi subito	chiedi a Zoltan di richiamarmi subito	-
+en	no	send it to Peter before lunch today	send it to Zoltan before lunch today	-
+en	no	ask John about the invoice from March	ask Trandel about the invoice from March	-
+en	no	the report goes to Susan this week	the report goes to Quillota this week	-
+en	no	open the project with Daniel after lunch	open the project with Vexor after lunch	-
+es	no	revisa el contrato y mándamelo hoy	mejor no mandes nada y lo veo yo mañana con Zoltan	-
+it	no	manda il preventivo a Paolo entro venerdì	invece aspetta lunedì e lo porto io di persona a Quillota	-
+en	no	send the report to Peter by Friday	forget it for now I will call Trandel on Monday instead	-
+es	no	es muy rápido y funciona bien	es muy veloz y anda perfecto	-
+it	no	il file è pronto per domani mattina	il documento è pronto per domani mattina	-
+en	no	great job on the demo yesterday	excellent work on the demo yesterday	-
+es	no	hola marta como estas hoy	Hola, Marta: ¿cómo estás hoy?	-
+it	no	ciao paolo come stai oggi	Ciao, Paolo. Come stai oggi?	-
+en	no	send me the file thanks a lot	Send me the file. Thanks a lot!	-
+es	no	gracias por todo lo que hiciste	thank you for everything you did	-
+es	no	ok perfecto nos vemos mañana	ok perfetto nos vemos mañana	-
+en	no	the meeting is tomorrow morning	la riunione è domani mattina	-
+es	no	quedamos a las 4 en la oficina	quedamos a las 5 en la oficina	-
+it	no	ci vediamo alle 10 davanti al bar	ci vediamo alle 11 davanti al bar	-
+en	no	the call is at 3 pm on Monday	the call is at 4 pm on Monday	-
+es	no	dile que hoy no puedo ir a la oficina	dile que no puedo	-
+en	no	send me the file today please and thanks	send me the file	-
+it	no	digli che oggi non posso venire in ufficio	digli che non posso	-

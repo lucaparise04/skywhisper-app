@@ -1,0 +1,8 @@
+/* Avisos del dictado que salen en la píldora (P5F3b) (es) */
+"dictation.err.disk" = "No se pudo guardar el audio: revisa el espacio del disco";
+"dictation.err.mic" = "No se pudo abrir el micrófono";
+"dictation.err.queueFull" = "Cola llena: el audio queda en la Biblioteca";
+"dictation.err.busy" = "Ocupado: el audio queda en la Biblioteca";
+"dictation.err.clipboard" = "Tu portapapeles es demasiado grande para guardarlo: no pegué para no perderlo. El dictado está en la Biblioteca";
+"dictation.err.paste" = "No se pudo pegar";
+"dictation.retrying" = "Reiniciando el motor…";

@@ -1,0 +1,14 @@
+# Lo que el escáner y el catálogo dejan pasar, cada entrada con su motivo (como máximo 70).
+# Formato:  literal: <texto exacto> | <motivo>      (un literal de código que parece texto y no lo es)
+#           clave: <tabla.clave> | <motivo>          (una clave cuyo inglés o italiano es idéntico al español: nombre propio, cognado)
+# Vacío al cerrar la Fase 1: «Home» ya difiere del español («Inicio»), y no hay literales permitidos todavía.
+clave: f2.lang.it | «Italiano» es el nombre del idioma en español y en italiano
+clave: f2.lang.tr | «Turco» es igual en español y en italiano
+clave: common.error | «Error: %@» se escribe igual en español y en inglés (cognado)
+clave: logs.part.app | «App» es el mismo término en los tres idiomas (nombre de la parte del registro)
+clave: library.duration.sec | «12,4 s»: solo cifra y unidad; el separador decimal sale de L10n y el texto es igual en los tres idiomas
+clave: library.duration.min | «1 min 05 s»: solo cifras y unidades, iguales en es, it y en
+plural: dictionary.learned.count@en | «%lld learned from your corrections»: el participio no cambia con el número
+plural: settings.audio.count@it | «audio» es invariable en italiano
+plural: import.count.audios@it | «audio» es invariable en italiano
+clave: import.count.audios | «audio» se escribe igual en español, inglés e italiano (cognado)

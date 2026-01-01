@@ -1,0 +1,21 @@
+# voz<TAB>lo que se dice<TAB>lo que suele devolver el motor<TAB>lo que debe salir (20 casos: 10 sueltos, 10 en frase)
+Mónica (Español (España))	mi firma	Mi firma.	Un saludo, Ana Ejemplo
+Mónica (Español (España))	mi dirección	Mi dirección.	Calle Falsa 123, 00000 Ciudad Ejemplo
+Mónica (Español (España))	mi correo	Mi correo	ana@example.com
+Mónica (Español (España))	mi teléfono	Mi teléfono.	+00 000 000 000
+Mónica (Español (España))	mi web	Mi web.	https://ejemplo.test
+Mónica (Español (España))	mi cargo	mi cargo	Directora de Ejemplos
+Mónica (Español (España))	mi empresa	Mi empresa.	Ejemplos y Pruebas S. L.
+Mónica (Español (España))	mi horario	Mi horario.	De lunes a viernes, de 9 a 17 h
+Mónica (Español (España))	buenos días equipo	Buenos días, equipo.	Buenos días, equipo. Esto es una prueba inventada.
+Mónica (Español (España))	mi despedida	Mi despedida.	Quedo atenta a tus noticias.\nUn abrazo,\nAna
+Mónica (Español (España))	escríbeme a mi correo cuando puedas	Escríbeme a mi correo cuando puedas.	Escríbeme a ana@example.com cuando puedas.
+Mónica (Español (España))	termina el mensaje con mi firma	Termina el mensaje con mi firma.	Termina el mensaje con Un saludo, Ana Ejemplo.
+Mónica (Español (España))	pon mi teléfono en la tarjeta	Pon mi teléfono en la tarjeta.	Pon +00 000 000 000 en la tarjeta.
+Mónica (Español (España))	la reunión es en mi dirección a las cinco	La reunión es en mi dirección a las cinco.	La reunión es en Calle Falsa 123, 00000 Ciudad Ejemplo a las cinco.
+Mónica (Español (España))	visita mi web para más información	Visita mi web para más información.	Visita https://ejemplo.test para más información.
+Mónica (Español (España))	firmo como mi cargo en la carta	Firmo como mi cargo en la carta.	Firmo como Directora de Ejemplos en la carta.
+Mónica (Español (España))	trabajo en mi empresa desde hace años	Trabajo en mi empresa desde hace años.	Trabajo en Ejemplos y Pruebas S. L. desde hace años.
+Mónica (Español (España))	atiendo en mi horario de siempre	Atiendo en mi horario de siempre.	Atiendo en De lunes a viernes, de 9 a 17 h de siempre.
+Mónica (Español (España))	hola a todos y buenos días equipo	Hola a todos y buenos días, equipo.	Hola a todos y Buenos días, equipo. Esto es una prueba inventada.
+Mónica (Español (España))	gracias por todo y mi despedida	Gracias por todo y mi despedida.	Gracias por todo y Quedo atenta a tus noticias.\nUn abrazo,\nAna.

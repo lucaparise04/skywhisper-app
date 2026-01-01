@@ -1,0 +1,2 @@
+# Archivos de otros dueños que la Fase 3 migra. `literales.py` no los escanea hasta que se quiten de aquí; `--todo` los escanea.
+# Formato:  <ruta> | <dueño>.   La Fase 3 deja este archivo vacío.

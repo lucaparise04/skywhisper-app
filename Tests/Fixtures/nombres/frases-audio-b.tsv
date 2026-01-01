@@ -1,0 +1,21 @@
+# Banco B: un nombre por frase, nombres que no se habían visto en el banco A. voz<TAB>frase<TAB>nombre.
+Eddy (Español (España))	Manda los avisos por Twilio antes de las cinco.	Twilio
+Eddy (Español (España))	Las métricas del servidor están en Datadog.	Datadog
+Eddy (Español (España))	Sube las fotos a Cloudinary para que carguen rápido.	Cloudinary
+Eddy (Español (España))	La newsletter sale por Mailchimp cada viernes.	Mailchimp
+Eddy (Español (México))	Abre un ticket en Zendesk con el caso del cliente.	Zendesk
+Eddy (Español (México))	Los clientes nuevos entran en Salesforce desde el formulario.	Salesforce
+Eddy (Español (México))	Los datos viven en Snowflake y se procesan de noche.	Snowflake
+Eddy (Español (México))	La landing la monté en Webflow en una tarde.	Webflow
+Eddy (Español (España))	El embudo de ventas lo mido con Mixpanel.	Mixpanel
+Eddy (Español (España))	Haz un panel en Metabase con los pedidos de la semana.	Metabase
+Eddy (Español (México))	El contenido del blog está en Contentful.	Contentful
+Eddy (Español (México))	Este resumen lo escribió Anthropic con su modelo nuevo.	Anthropic
+Eddy (Inglés (EE. UU.))	Our customer chat runs on Intercom.	Intercom
+Eddy (Inglés (EE. UU.))	She prototyped the app in Replit over the weekend.	Replit
+Eddy (Inglés (EE. UU.))	The admin panel was built with Retool.	Retool
+Eddy (Inglés (EE. UU.))	Every build goes through Jenkins before release.	Jenkins
+Eddy (Inglés (EE. UU.))	He tests the API calls in Postman.	Postman
+Eddy (Inglés (EE. UU.))	Our end to end tests run on Cypress.	Cypress
+Eddy (Inglés (EE. UU.))	The warehouse is Databricks, not Snowflake.	Databricks;Snowflake
+Eddy (Inglés (EE. UU.))	We store the images in Cloudinary and the logs in Datadog.	Cloudinary;Datadog

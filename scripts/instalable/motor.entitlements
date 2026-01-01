@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<!-- Solo el ejecutable de Python. Con un certificado propio (sin identificador de equipo) y el runtime reforzado, macOS rechaza cada
+     biblioteca del motor («different Team IDs») sin este permiso. Con una cuenta de Apple deja de hacer falta. -->
+<key>com.apple.security.cs.disable-library-validation</key><true/>
+</dict></plist>

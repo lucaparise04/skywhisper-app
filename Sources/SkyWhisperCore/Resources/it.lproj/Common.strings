@@ -1,0 +1,16 @@
+/* Palabras de botón y avisos que se repiten en varias pantallas (it) */
+"common.add" = "Aggiungi";
+"common.edit" = "Modifica";
+"common.delete" = "Elimina";
+"common.remove" = "Togli";
+"common.save" = "Salva";
+"common.cancel" = "Annulla";
+"common.change" = "Cambia…";
+"common.undo" = "Annulla";
+"common.search" = "Cerca";
+"common.copy" = "Copia";
+"common.copied" = "Copiato";
+"common.error" = "Errore: %@";
+"common.saveFailed" = "Impossibile salvare. Riprova.";
+"common.saveFailedChange" = "Impossibile salvare la modifica. Riprova.";
+"common.backTo" = "Torna a %@";

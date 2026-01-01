@@ -1,0 +1,9 @@
+# Claves que el código arma al ejecutar (`L("prefijo.\(valor)")`): no se pueden comprobar una a una, se comprueban por su prefijo.
+# Formato:  <prefijo> | <motivo>.  Cada prefijo tiene que usarse de verdad en el código y tener al menos una clave en las tablas.
+uninstall.item. | una fila por cada tipo de lo que se desinstala (UninstallKind)
+f2.lang. | el nombre de cada idioma por su código (es, it, en, fr…)
+style.example.said. | los fragmentos del ejemplo «Dices → Se pega» de Estilo
+logs.part. | la parte del registro por su categoría; sin frase se enseña el código tal cual (L10n.lookup)
+logs.discard. | el motivo de un descarte por su código; sin frase, «desconocido»
+logs.msg. | la frase de cada evento del registro por su código; sin frase se enseña el código
+import.part. | el título de cada parte que se trae (diccionario, instrucción de limpieza, historial, audios) por su nombre (ImportText.Part)

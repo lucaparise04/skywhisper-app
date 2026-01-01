@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>library.dictations</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld dictado</string>
+			<key>other</key>
+			<string>%lld dictados</string>
+		</dict>
+	</dict>
+	<key>library.cleaned.n</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>La limpieza quitó %lld palabra.</string>
+			<key>other</key>
+			<string>La limpieza quitó %lld palabras.</string>
+		</dict>
+	</dict>
+	<key>library.learned.more</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Aprendí «%1$@» y %2$#@more@. Desde el próximo dictado salen bien.</string>
+		<key>more</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>1 más</string>
+			<key>other</key>
+			<string>%lld más</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

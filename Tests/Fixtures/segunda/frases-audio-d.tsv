@@ -1,0 +1,21 @@
+# Banco D: se escribió y se midió UNA vez al final, sin ajustar nada después. voz<TAB>frase<TAB>nombres;…
+Flo (Español (España))	Los eventos pasan por Kafka y los flujos los orquesta Airflow.	Kafka;Airflow
+Flo (Español (España))	Guarda los documentos en MongoDB y búscalos con Elasticsearch.	MongoDB;Elasticsearch
+Reed (Español (México))	Administra los contenedores con Portainer y mide con Prometheus.	Portainer;Prometheus
+Reed (Español (México))	El empaquetado lo hace Webpack y los informes salen de Amplitude.	Webpack;Amplitude
+Mónica (Español (España))	Automatiza los servidores con Ansible y sincroniza datos con Fivetran.	Ansible;Fivetran
+Mónica (Español (España))	La API está en Laravel y el panel en Django.	Laravel;Django
+Paulina (Español (México))	El código vive en Bitbucket y las tareas en ClickUp.	Bitbucket;ClickUp
+Paulina (Español (México))	Los acuerdos están en Pipedrive y el curso en Hotmart.	Pipedrive;Hotmart
+Eddy (Español (España))	Programa las publicaciones con Typefully y vende en Kajabi.	Typefully;Kajabi
+Eddy (Español (México))	Las tareas las lleva Asana y las clases Teachable.	Asana;Teachable
+Reed (Inglés (EE. UU.))	We stream events through Kafka and schedule jobs in Airflow.	Kafka;Airflow
+Reed (Inglés (EE. UU.))	The documents sit in MongoDB and the search runs on Elasticsearch.	MongoDB;Elasticsearch
+Flo (Inglés (EE. UU.))	He manages containers with Portainer and tracks metrics in Prometheus.	Portainer;Prometheus
+Flo (Inglés (EE. UU.))	The bundle is built by Webpack and the reports come from Amplitude.	Webpack;Amplitude
+Eddy (Inglés (EE. UU.))	Servers are configured with Ansible and data moves with Fivetran.	Ansible;Fivetran
+Eddy (Inglés (EE. UU.))	Our backend is Laravel and the admin is Django.	Laravel;Django
+Eddy (Italiano (Italia))	Il codice sta su Bitbucket e i compiti su ClickUp.	Bitbucket;ClickUp
+Eddy (Italiano (Italia))	Gli eventi passano da Kafka e i flussi da Airflow.	Kafka;Airflow
+Mónica (Español (España))	Migra los datos a Elasticsearch y los gráficos a Prometheus.	Elasticsearch;Prometheus
+Paulina (Español (México))	Programa en Typefully y cobra con Kajabi.	Typefully;Kajabi

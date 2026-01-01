@@ -1,0 +1,49 @@
+# Palabras que SÍ pueden salir en pantalla sin corchetes en pseudo: datos inventados de las capturas, nombres propios y marcas (una por línea).
+# Lo que no está aquí y se lee sin corchetes es un texto que no pasó por L. Cada línea con su motivo tras «#» no hace falta; son datos, no excepciones de código.
+SkyWhisper
+Whisper
+Quintarolo
+Trasmare
+Brisal
+Hetzner
+Quiraflyo
+BrisaMontes
+Mazzucato
+Mazzucatto
+Scalas
+Quiraflo
+tras mare
+esca las
+brisa montes
+AirPods Pro
+Mail
+Outlook
+Telegram
+WhatsApp
+iTerm
+Cursor
+Micrófono de MacBook Air
+Micrófono de Mac mini
+Micrófono de MacBook Pro
+history.sqlite.pendiente.jsonl
+settings.json.ilegible
+# El último dictado de los datos inventados de las capturas de Inicio (palabras de un dictado de ejemplo, en español: es texto del usuario, no de la interfaz)
+clínica
+como
+contrato
+Déjala
+mucho
+otro
+parte
+propuesta
+páginas
+quita
+Revisa
+soporte
+Escribe con un tono cercano y frases cortas.
+Llev
+lego
+# Valores de «why=» de las líneas de Registros (códigos del archivo de registro, que no se traducen: son datos)
+other_key
+cancel
+razon_nueva

@@ -1,0 +1,5 @@
+/* Modo privado y lectura del contexto (F3b): filas de Ajustes (es) */
+"privacy.private.title" = "Modo privado: no guardar";
+"privacy.private.help" = "Lo que dictes se pega, pero no queda en la Biblioteca ni se guarda su audio. Tampoco aprende de tus correcciones.";
+"privacy.context.title" = "Leer el contexto de la app";
+"privacy.context.help" = "SkyWhisper mira qué app tienes delante para pegar a su manera y dar a cada tipo de app su estilo. Apagado, no mira nada: ni la app ni el campo donde escribes.";

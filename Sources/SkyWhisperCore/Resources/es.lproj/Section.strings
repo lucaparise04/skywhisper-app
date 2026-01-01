@@ -1,0 +1,7 @@
+/* Los seis apartados de la ventana principal (AppSection). */
+"section.home" = "Inicio";
+"section.library" = "Biblioteca";
+"section.dictionary" = "Diccionario";
+"section.style" = "Estilo";
+"section.settings" = "Ajustes";
+"section.logs" = "Registros";

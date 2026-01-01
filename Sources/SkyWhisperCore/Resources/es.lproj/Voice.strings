@@ -1,0 +1,13 @@
+/* Atajos de voz (F3a): la sección del Diccionario (es) */
+"voice.tab" = "Atajos de voz";
+"voice.help" = "Di una frase corta y se escribe un texto largo. Solo cuando la dices entera; una palabra parecida no cuenta.";
+"voice.empty.title" = "Todavía no hay atajos de voz";
+"voice.empty.text" = "Añade el primero arriba, por ejemplo «mi firma»: se usa desde el siguiente dictado.";
+"voice.trigger.label" = "Cuando dices";
+"voice.expansion.label" = "Escribe";
+"voice.trigger.hint" = "Por ejemplo, mi firma";
+"voice.expansion.hint" = "Un saludo, Ana Ejemplo";
+"voice.error.emptyTrigger" = "Escribe lo que vas a decir.";
+"voice.error.emptyExpansion" = "Escribe el texto que debe salir.";
+"voice.error.duplicate" = "Ya tienes un atajo para «%@».";
+"voice.deleted" = "Borraste el atajo «%@».";

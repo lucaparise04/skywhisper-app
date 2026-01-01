@@ -1,0 +1,5 @@
+/* Modo privado y lectura del contexto (F3b): filas de Ajustes (it) */
+"privacy.private.title" = "Modalità privata: non salvare";
+"privacy.private.help" = "Ciò che detti viene incollato, ma non resta nella Libreria e il suo audio non viene salvato. Non impara nemmeno dalle tue correzioni.";
+"privacy.context.title" = "Leggi il contesto dell'app";
+"privacy.context.help" = "SkyWhisper guarda quale app hai davanti per adattare l'incollaggio a quell'app e dare a ogni tipo di app il proprio stile. Disattivato, non guarda nulla: né l'app né il campo in cui scrivi.";

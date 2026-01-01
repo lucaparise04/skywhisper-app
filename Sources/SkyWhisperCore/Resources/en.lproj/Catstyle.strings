@@ -1,0 +1,18 @@
+/* Estilo por tipo de app (F3b): título, ejemplos y punto final (en) */
+"catstyle.heading" = "Style by type of app";
+"catstyle.intro" = "Each type of app can have its own style. Write only what changes: it is added to the cleanup instruction above. If you leave it empty, only the one above is used: nothing changes until you write something.";
+"catstyle.title.email" = "Email";
+"catstyle.title.messaging" = "Messaging";
+"catstyle.title.code" = "Code and terminal";
+"catstyle.apps.messaging" = "Messages, WhatsApp, Telegram, Slack";
+"catstyle.empty" = "No style of its own";
+"catstyle.custom" = "Own style";
+"catstyle.remove" = "Remove the style";
+"catstyle.example.email" = "Start with a greeting (“Hi,” or “Good morning,”) and write complete sentences. Don't remove or change any word and don't answer questions: you only add the greeting. Examples: “tomorrow I'll call you” becomes “Hi, tomorrow I'll call you.”; “can you send me the file?” becomes “Hi, can you send me the file?”";
+"catstyle.example.messaging" = "Write like a chat message. The last sentence has NO final period (remove it; “?” and “!” do stay). Examples: “I'll be there in ten minutes.” becomes “I'll be there in ten minutes”; “Are you coming tomorrow?” stays the same.";
+"catstyle.example.code" = "The last sentence has NO final period (remove it). Leave commands, paths and function and variable names exactly as they are. Examples: “Run git status.” becomes “Run git status”; “Open src/app.ts and change getUser.” becomes “Open src/app.ts and change getUser”.";
+"catstyle.exampleButton" = "Insert an example";
+"catstyle.ending.title" = "Final period";
+"catstyle.ending.asModel" = "Decided by the cleanup";
+"catstyle.ending.none" = "No final period";
+"catstyle.ending.always" = "Always with a final period";

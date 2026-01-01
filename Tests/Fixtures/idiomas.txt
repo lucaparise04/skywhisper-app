@@ -1,0 +1,6 @@
+it|Allora, domani mattina devo andare in banca per aprire un conto, poi passo a prenderti alla stazione.
+it|Ehm, non so se riesco a finire la relazione entro venerdì, perché mi mancano ancora i dati di vendita.
+it|Puoi dirmi che ora è? Perché devo prendere il treno per Milano e non vorrei arrivare in ritardo.
+en|So, I think we should move the meeting to Thursday because half the team is out on Wednesday.
+en|Can you send me the report by tomorrow morning, please? I need it before the call with the client.
+en|Um, I was wondering if we could, like, review the budget before the end of the week.

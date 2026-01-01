@@ -1,0 +1,13 @@
+/* Atajos de voz (F3a): la sección del Diccionario (en) */
+"voice.tab" = "Voice shortcuts";
+"voice.help" = "Say a short phrase and a long text is typed. Only when you say all of it; a similar word doesn't count.";
+"voice.empty.title" = "No voice shortcuts yet";
+"voice.empty.text" = "Add the first one above, for example “my signature”: it works from your next dictation.";
+"voice.trigger.label" = "When you say";
+"voice.expansion.label" = "Type";
+"voice.trigger.hint" = "For example, my signature";
+"voice.expansion.hint" = "Kind regards, Ana Example";
+"voice.error.emptyTrigger" = "Type what you are going to say.";
+"voice.error.emptyExpansion" = "Type the text that should come out.";
+"voice.error.duplicate" = "You already have a shortcut for “%@”.";
+"voice.deleted" = "You deleted the shortcut “%@”.";

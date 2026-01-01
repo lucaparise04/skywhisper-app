@@ -1,0 +1,5 @@
+/* Modo privado y lectura del contexto (F3b): filas de Ajustes (en) */
+"privacy.private.title" = "Private mode: don't save";
+"privacy.private.help" = "What you dictate is pasted, but it isn't kept in the Library and its audio isn't saved. It doesn't learn from your corrections either.";
+"privacy.context.title" = "Read the app context";
+"privacy.context.help" = "SkyWhisper checks which app is in front so it can paste the way that app needs and give each type of app its own style. When off, it looks at nothing: neither the app nor the field you type in.";

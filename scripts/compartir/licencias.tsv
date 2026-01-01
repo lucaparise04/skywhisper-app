@@ -1,0 +1,62 @@
+# Licencias de lo que SkyWhisper usa y no es suyo. Lo lee scripts/compartir/avisos.sh y de aquí sale THIRD-PARTY-NOTICES.md.
+# Columnas, separadas por TABULADOR: tipo · nombre · versión · licencia (SPDX) · enlace · nota
+# tipo: paquete (cada línea de Engine/requirements.lock, con su versión exacta) · python · biblioteca (C que lleva dentro el Python embebido; su texto va en scripts/instalable/licencias/) · modelo · tipografia
+# Cómo se reunió (16-dic-2026, red solo de lectura): paquetes, de la ficha JSON de PyPI de cada versión (license_expression, o el campo
+# license y los clasificadores cuando falta; en jinja2, mdurl, safetensors, anyio, tiktoken y tqdm se leyó además el LICENSE de la rueda);
+# modelos, de la API de Hugging Face. Un paquete nuevo en el lock hace fallar avisos.sh hasta que se añada aquí su fila, ya leída.
+# Para consultar uno: scripts/compartir/licencia-consultar.sh <nombre> <versión>
+python	CPython	3.12.16	PSF-2.0	https://docs.python.org/3/license.html	Interpreter used by the speech engine
+modelo	whisper-large-v3-turbo (MLX conversion)	mlx-community/whisper-large-v3-turbo, main@a4aaeec	MIT	https://huggingface.co/openai/whisper-large-v3-turbo	The card of the MLX conversion declares no license; it is a conversion of the OpenAI model, whose card and repository (https://github.com/openai/whisper) declare MIT.
+modelo	Qwen3-4B-Instruct-2507 (MLX 4-bit conversion)	mlx-community/Qwen3-4B-Instruct-2507-4bit, main@50d4277	Apache-2.0	https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit	The cards of the conversion and of the original model (Qwen/Qwen3-4B-Instruct-2507) declare Apache-2.0.
+tipografia	Righteous Regular	1.000	OFL-1.1	assets/fonts/OFL-Righteous.txt	SIL Open Font License 1.1; the full text ships with the code. Author: Brian J. Bonislawsky (Astigmatic).
+paquete	annotated-doc	0.0.7	MIT	https://pypi.org/project/annotated-doc/0.0.7/	https://github.com/fastapi/annotated-doc
+paquete	annotated-types	0.8.0	MIT	https://pypi.org/project/annotated-types/0.8.0/	https://github.com/annotated-types/annotated-types
+paquete	anyio	4.16.0	MIT	https://pypi.org/project/anyio/4.16.0/	
+paquete	click	8.5.1	BSD-3-Clause	https://pypi.org/project/click/8.5.1/	https://github.com/pallets/click/
+paquete	filelock	4.6.0	MIT	https://pypi.org/project/filelock/4.6.0/	https://github.com/tox-dev/filelock
+paquete	fsspec	2026.9.0	BSD-3-Clause	https://pypi.org/project/fsspec/2026.9.0/	https://github.com/fsspec/filesystem_spec
+paquete	h11	0.16.0	MIT	https://pypi.org/project/h11/0.16.0/	https://github.com/python-hyper/h11
+paquete	hf-xet	1.8.2	Apache-2.0	https://pypi.org/project/hf-xet/1.8.2/	https://github.com/huggingface/xet-core
+paquete	httpcore2	2.18.1	BSD-3-Clause	https://pypi.org/project/httpcore2/2.18.1/	https://github.com/pydantic/httpx2
+paquete	httpx2	2.18.1	BSD-3-Clause	https://pypi.org/project/httpx2/2.18.1/	https://github.com/pydantic/httpx2
+paquete	huggingface-hub	2.7.0	Apache-2.0	https://pypi.org/project/huggingface-hub/2.7.0/	https://github.com/huggingface/huggingface_hub
+paquete	idna	3.22	BSD-3-Clause	https://pypi.org/project/idna/3.22/	https://github.com/kjd/idna
+paquete	jinja2	3.1.6	BSD-3-Clause	https://pypi.org/project/jinja2/3.1.6/	https://github.com/pallets/jinja/
+paquete	kernels	0.19.1	Apache-2.0	https://pypi.org/project/kernels/0.19.1/	https://github.com/huggingface/kernels
+paquete	markdown-it-py	4.3.0	MIT	https://pypi.org/project/markdown-it-py/4.3.0/	https://github.com/executablebooks/markdown-it-py
+paquete	markupsafe	3.0.4	BSD-3-Clause	https://pypi.org/project/markupsafe/3.0.4/	https://github.com/pallets/markupsafe/
+paquete	mdurl	0.1.2	MIT	https://pypi.org/project/mdurl/0.1.2/	
+paquete	mlx	0.32.5	MIT	https://pypi.org/project/mlx/0.32.5/	https://github.com/ml-explore/mlx
+paquete	mlx-lm	0.32.2	MIT	https://pypi.org/project/mlx-lm/0.32.2/	https://github.com/ml-explore/mlx-lm
+paquete	mlx-metal	0.32.5	MIT	https://pypi.org/project/mlx-metal/0.32.5/	https://github.com/ml-explore/mlx
+paquete	mlx-whisper	0.4.3	MIT	https://pypi.org/project/mlx-whisper/0.4.3/	https://github.com/ml-explore/mlx-examples
+paquete	more-itertools	11.2.1	MIT	https://pypi.org/project/more-itertools/11.2.1/	https://github.com/more-itertools/more-itertools
+paquete	numpy	2.5.5	BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0	https://pypi.org/project/numpy/2.5.5/	
+paquete	packaging	26.4	Apache-2.0 OR BSD-2-Clause	https://pypi.org/project/packaging/26.4/	https://github.com/pypa/packaging
+paquete	protobuf	7.37.0	BSD-3-Clause	https://pypi.org/project/protobuf/7.37.0/	https://developers.google.com/protocol-buffers/
+paquete	pydantic	2.14.4	MIT	https://pypi.org/project/pydantic/2.14.4/	https://github.com/pydantic/pydantic
+paquete	pydantic-core	2.50.5	MIT	https://pypi.org/project/pydantic-core/2.50.5/	https://github.com/pydantic/pydantic
+paquete	pygments	2.21.0	BSD-2-Clause	https://pypi.org/project/pygments/2.21.0/	https://pygments.org
+paquete	pyyaml	6.0.4	MIT	https://pypi.org/project/pyyaml/6.0.4/	https://pyyaml.org/
+paquete	regex	2026.12.10	Apache-2.0 AND CNRI-Python	https://pypi.org/project/regex/2026.12.10/	https://github.com/mrabarnett/mrab-regex
+paquete	rich	15.0.0	MIT	https://pypi.org/project/rich/15.0.0/	https://github.com/Textualize/rich
+paquete	safetensors	0.8.0	Apache-2.0	https://pypi.org/project/safetensors/0.8.0/	https://github.com/huggingface/safetensors
+paquete	sentencepiece	0.2.3	Apache-2.0	https://pypi.org/project/sentencepiece/0.2.3/	https://github.com/google/sentencepiece
+paquete	shellingham	1.5.4	ISC	https://pypi.org/project/shellingham/1.5.4/	https://github.com/sarugaku/shellingham
+paquete	tiktoken	0.14.0	MIT	https://pypi.org/project/tiktoken/0.14.0/	
+paquete	tokenizers	0.23.3	Apache-2.0	https://pypi.org/project/tokenizers/0.23.3/	https://github.com/huggingface/tokenizers
+paquete	tomlkit	0.15.3	MIT	https://pypi.org/project/tomlkit/0.15.3/	https://github.com/python-poetry/tomlkit
+paquete	tqdm	4.70.1	MPL-2.0 AND MIT	https://pypi.org/project/tqdm/4.70.1/	
+paquete	transformers	5.27.1	Apache-2.0	https://pypi.org/project/transformers/5.27.1/	https://github.com/huggingface/transformers
+paquete	truststore	0.10.5	MIT	https://pypi.org/project/truststore/0.10.5/	https://github.com/sethmlarson/truststore
+paquete	typer	0.29.3	MIT	https://pypi.org/project/typer/0.29.3/	https://github.com/fastapi/typer
+paquete	typing-extensions	4.16.0	PSF-2.0	https://pypi.org/project/typing-extensions/4.16.0/	https://github.com/python/typing_extensions
+paquete	typing-inspection	0.4.5	MIT	https://pypi.org/project/typing-inspection/0.4.5/	https://github.com/pydantic/typing-inspection
+biblioteca	OpenSSL	3.5.9	Apache-2.0	scripts/instalable/licencias/apache-2.0.txt	Version read from the strings of libpython3.12.dylib; used by the ssl and hashlib modules. Copyright line of the OpenSSL Project: see https://github.com/openssl/openssl
+biblioteca	Expat	2.11.0	MIT	scripts/instalable/licencias/expat-MIT.txt	Version read from the strings of libpython3.12.dylib; used by pyexpat (XML).
+biblioteca	SQLite	built into CPython 3.12.16	blessing (public domain)	scripts/instalable/licencias/sqlite-public-domain.txt	Used by the sqlite3 module; the exact SQLite version was not read.
+biblioteca	libmpdec (mpdecimal)	built into CPython 3.12.16	BSD-2-Clause	scripts/instalable/licencias/libmpdec-BSD-2-Clause.txt	Used by the decimal module. Text read from the 4.0.1 release; the license is the same for every release.
+biblioteca	bzip2 / libbzip2	1.0.8	bzip2-1.0.6	scripts/instalable/licencias/bzip2.txt	Version read from the strings of libpython3.12.dylib; used by the bz2 module.
+biblioteca	liblzma (XZ Utils)	built into CPython 3.12.16	0BSD	scripts/instalable/licencias/xz-liblzma-0BSD.txt	Used by the lzma module. Text read from the XZ Utils 5.8.4 release (the version string 5.8.4 is also in the binary).
+biblioteca	libffi	built into CPython 3.12.16	MIT	scripts/instalable/licencias/libffi-MIT.txt	Used by the ctypes module.
+biblioteca	HACL* (verified hash functions)	built into CPython 3.12.16	MIT OR Apache-2.0	scripts/instalable/licencias/apache-2.0.txt	Used by hashlib (SHA-3). Dual-licensed; SkyWhisper redistributes it under the Apache-2.0 terms, whose text is linked.

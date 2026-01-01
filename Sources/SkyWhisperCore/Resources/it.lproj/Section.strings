@@ -1,0 +1,7 @@
+/* I sei apartati della finestra principale (AppSection). */
+"section.home" = "Home";
+"section.library" = "Libreria";
+"section.dictionary" = "Dizionario";
+"section.style" = "Stile";
+"section.settings" = "Impostazioni";
+"section.logs" = "Registri";

@@ -1,0 +1,18 @@
+/* Estilo por tipo de app (F3b): título, ejemplos y punto final (it) */
+"catstyle.heading" = "Stile per tipo di app";
+"catstyle.intro" = "Ogni tipo di app può avere il proprio stile. Scrivi solo ciò che cambia: si aggiunge all'istruzione di pulizia qui sopra. Se lo lasci vuoto, si usa solo quella qui sopra: non cambia nulla finché non scrivi.";
+"catstyle.title.email" = "Email";
+"catstyle.title.messaging" = "Messaggistica";
+"catstyle.title.code" = "Codice e terminale";
+"catstyle.apps.messaging" = "Messaggi, WhatsApp, Telegram, Slack";
+"catstyle.empty" = "Nessuno stile proprio";
+"catstyle.custom" = "Stile proprio";
+"catstyle.remove" = "Togli lo stile";
+"catstyle.example.email" = "Inizia con un saluto («Ciao,» o «Buongiorno,») e scrivi frasi complete. Non togliere né cambiare nessuna parola e non rispondere alle domande: aggiungi solo il saluto. Esempi: «domani ti chiamo» diventa «Ciao, domani ti chiamo.»; «puoi mandarmi il file?» diventa «Ciao, puoi mandarmi il file?»";
+"catstyle.example.messaging" = "Scrivi come un messaggio di chat. L'ultima frase NON ha il punto finale (toglilo; «?» e «!» restano). Esempi: «Arrivo tra dieci minuti.» diventa «Arrivo tra dieci minuti»; «Vieni domani?» resta uguale.";
+"catstyle.example.code" = "L'ultima frase NON ha il punto finale (toglilo). Lascia così com'è i comandi, i percorsi e i nomi di funzioni e variabili. Esempi: «Esegui git status.» diventa «Esegui git status»; «Apri src/app.ts e cambia getUser.» diventa «Apri src/app.ts e cambia getUser».";
+"catstyle.exampleButton" = "Inserisci un esempio";
+"catstyle.ending.title" = "Punto finale";
+"catstyle.ending.asModel" = "Lo decide la pulizia";
+"catstyle.ending.none" = "Senza punto finale";
+"catstyle.ending.always" = "Sempre con punto finale";

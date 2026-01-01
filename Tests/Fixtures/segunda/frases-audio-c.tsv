@@ -1,0 +1,21 @@
+# Banco C: nombres no vistos en A ni en B, voces distintas; NO se usa para ajustar. voz<TAB>frase<TAB>nombres;…
+Reed (Español (España))	Aloja el servidor en Hetzner y guarda los archivos en Firebase.	Hetzner;Firebase
+Reed (Español (España))	Los pedidos caen en Airtable y el formulario es de Typeform.	Airtable;Typeform
+Flo (Español (México))	El contenido lo gestiona Strapi y la autenticación Keycloak.	Strapi;Keycloak
+Flo (Español (México))	Guarda las claves en Bitwarden y las notas en Obsidian.	Bitwarden;Obsidian
+Mónica (Español (España))	El proxy inverso es Traefik y el despliegue lo hace Coolify.	Traefik;Coolify
+Mónica (Español (España))	Monta la cadena con LangChain y prueba el modelo en Hugging Face.	LangChain;Hugging Face
+Paulina (Español (México))	Registra los errores en Sentry y los eventos en Segment.	Sentry;Segment
+Paulina (Español (México))	La campaña salió por Mailgun y el análisis lo hice con Semrush.	Mailgun;Semrush
+Eddy (Español (España))	El servidor está en Fastify y las pruebas en Vitest.	Fastify;Vitest
+Eddy (Español (España))	El catálogo de componentes vive en Storybook.	Storybook
+Eddy (Español (México))	Mide los clics con Hotjar y agenda con Notion.	Hotjar;Notion
+Flo (Español (España))	El pago se procesa con Adyen y la factura con Revolut.	Adyen;Revolut
+Reed (Inglés (EE. UU.))	We host the API on Heroku and the images on Cloudinary.	Heroku;Cloudinary
+Reed (Inglés (EE. UU.))	The forms are built with Typeform and the data lands in Airtable.	Typeform;Airtable
+Flo (Inglés (EE. UU.))	He keeps his passwords in Bitwarden and his notes in Obsidian.	Bitwarden;Obsidian
+Flo (Inglés (EE. UU.))	The reverse proxy is Traefik and the logs go to Sentry.	Traefik;Sentry
+Eddy (Inglés (EE. UU.))	She started the project with Strapi and Fastify.	Strapi;Fastify
+Eddy (Inglés (EE. UU.))	Our checkout uses Adyen and the dashboards live in Metabase.	Adyen;Metabase
+Eddy (Inglés (EE. UU.))	Open Storybook and run Vitest before merging.	Storybook;Vitest
+Reed (Inglés (EE. UU.))	Deploy it on Hetzner behind Traefik.	Hetzner;Traefik

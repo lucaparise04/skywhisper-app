@@ -1,0 +1,3 @@
+# Textos que salen en estas pantallas pero viven en archivos de otros dueños (scripts/i18n/fase3.txt); la Fase 3 los migra y vacía este archivo.
+# Formato:  <pantalla>|<palabra o frase>   (solo vale en esta pantalla de la matriz de pantallas.sh)
+# P5F3a migró LogModel (partes y frases de Registros): ya no quedan entradas de ese archivo.

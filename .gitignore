@@ -1,0 +1,23 @@
+# macOS y Swift
+.DS_Store
+.build/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# Material de trabajo y datos personales: nunca en git
+.tmp/
+*.dmg
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+*.pem
+*.p12
+*.keychain-db
+__pycache__/
+# Ningún audio entra en git: los de prueba se generan con scripts/banco/generar-audios.sh (ver Tests/Fixtures/LEEME.md)
+*.wav

@@ -1,0 +1,12 @@
+/* Teclas de dictado: nombres, motivos de rechazo y avisos (HotkeyCapture, HotkeyName) (es) */
+"hotkey.side.right" = "derecho";
+"hotkey.side.left" = "izquierdo";
+"hotkey.yours" = "tu tecla";
+"hotkey.numbered" = "Tecla %lld";
+"hotkey.reject.letter" = "Una letra, un número o un signo solo no vale: se escribiría cada vez que dictas. Elige ⌘, ⌥, ⌃, ⇧, fn o una tecla de función (de F1 a F20).";
+"hotkey.reject.capsLock" = "Bloq Mayús no vale: se queda activada. Elige ⌘, ⌥, ⌃, ⇧, fn o una tecla de función (de F1 a F20).";
+"hotkey.advice.otherApp" = "Otra app de dictado también puede usar ⌘ derecho. Si tienes una abierta en esta Mac, pegarían las dos.";
+"hotkey.advice.fn" = "macOS usa fn para el selector de emojis y el dictado del sistema. Si salen al dictar, cámbialo en Ajustes del Sistema › Teclado.";
+"hotkey.advice.sideModifier" = "Esta tecla la usas en atajos (⌘C, ⇧ para mayúsculas): la píldora saltará al teclear. Mejor una de la derecha.";
+"hotkey.advice.functionKey" = "%@ también hace cosas del sistema (brillo, volumen) y de cada app. F13 a F20 casi nunca.";
+"hotkey.advice.reaches" = "La tecla de función sigue llegando a la app que tengas delante.";

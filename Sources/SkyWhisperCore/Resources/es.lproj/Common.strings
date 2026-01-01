@@ -1,0 +1,16 @@
+/* Palabras de botón y avisos que se repiten en varias pantallas (es) */
+"common.add" = "Añadir";
+"common.edit" = "Editar";
+"common.delete" = "Borrar";
+"common.remove" = "Quitar";
+"common.save" = "Guardar";
+"common.cancel" = "Cancelar";
+"common.change" = "Cambiar…";
+"common.undo" = "Deshacer";
+"common.search" = "Buscar";
+"common.copy" = "Copiar";
+"common.copied" = "Copiado";
+"common.error" = "Error: %@";
+"common.saveFailed" = "No se pudo guardar. Prueba otra vez.";
+"common.saveFailedChange" = "No se pudo guardar el cambio. Prueba otra vez.";
+"common.backTo" = "Volver a %@";

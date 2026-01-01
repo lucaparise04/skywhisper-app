@@ -1,0 +1,6 @@
+/* Rangos de fecha del menú de la Biblioteca (LibraryDateRange) (es) */
+"daterange.any" = "Cualquier fecha";
+"daterange.today" = "Hoy";
+"daterange.yesterday" = "Ayer";
+"daterange.last7" = "Últimos 7 días";
+"daterange.last30" = "Últimos 30 días";

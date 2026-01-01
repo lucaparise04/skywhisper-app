@@ -1,0 +1,14 @@
+/* Pegar el último dictado (F3a): la fila de Ajustes y sus avisos (en) */
+"paste.title" = "Paste last dictation";
+"paste.help" = "With this shortcut, in any app, the last thing you dictated is pasted again. Your clipboard stays as it was.";
+"paste.listening" = "Press the combination (⌃, ⌥ or ⌘ and a key). Esc cancels.";
+"paste.listeningChip" = "Press the combination…";
+"paste.none" = "No shortcut";
+"paste.turnOff" = "Remove shortcut";
+"paste.current" = "Current shortcut: %@";
+"paste.noHistory" = "There is no dictation to paste yet.";
+"paste.reject.key" = "That key won't work. Use a letter, a digit or a function key together with ⌃, ⌥ or ⌘.";
+"paste.reject.noModifier" = "Add ⌃, ⌥ or ⌘: a letter on its own would be typed every time you press it.";
+"paste.reject.reserved" = "%@ is already used by the system or almost every app. Try another combination.";
+"paste.reject.dictation" = "That combination includes the same key you dictate with (%@) and would start a dictation. Try another.";
+"paste.unknownKey" = "key %lld";

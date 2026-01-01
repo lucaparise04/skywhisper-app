@@ -1,0 +1,13 @@
+/* Atajos de voz (F3a): la sección del Diccionario (it) */
+"voice.tab" = "Scorciatoie vocali";
+"voice.help" = "Di' una frase breve e viene scritto un testo lungo. Solo quando la dici per intero; una parola simile non vale.";
+"voice.empty.title" = "Ancora nessuna scorciatoia vocale";
+"voice.empty.text" = "Aggiungi la prima qui sopra, per esempio «la mia firma»: vale dalla prossima dettatura.";
+"voice.trigger.label" = "Quando dici";
+"voice.expansion.label" = "Scrivi";
+"voice.trigger.hint" = "Per esempio, la mia firma";
+"voice.expansion.hint" = "Cordiali saluti, Ana Esempio";
+"voice.error.emptyTrigger" = "Scrivi ciò che dirai.";
+"voice.error.emptyExpansion" = "Scrivi il testo che deve comparire.";
+"voice.error.duplicate" = "Hai già una scorciatoia per «%@».";
+"voice.deleted" = "Hai eliminato la scorciatoia «%@».";

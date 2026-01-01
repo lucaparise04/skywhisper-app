@@ -1,0 +1,30 @@
+# nombre|idioma|texto dicho (frases inventadas, voz del sistema; las palabras sueltas son el control de «sí/vale/ok»)
+es-01|es|Nos vemos mañana a las diez.
+es-02|es|Mándame el archivo por correo.
+es-03|es|Necesito revisar el presupuesto.
+es-04|es|Llego a casa en diez minutos.
+es-05|es|Ya terminé la primera parte.
+es-06|es|Reserva una mesa para cuatro.
+es-07|es|El pedido sale esta tarde.
+es-08|es|Confirma la reunión del jueves.
+es-09|es|Voy a llamar al cliente ahora.
+es-10|es|Guarda una copia en la carpeta.
+es-11|es|Cambia el título de la presentación.
+es-12|es|No encuentro las llaves del coche.
+it-01|it|Ci vediamo domani mattina alle nove.
+it-02|it|Mandami il documento per favore.
+it-03|it|Ho quasi finito il lavoro.
+it-04|it|Prenota un tavolo per stasera.
+it-05|it|Arrivo tra dieci minuti.
+it-06|it|Devo chiamare il cliente.
+it-07|it|Controlla il preventivo di oggi.
+it-08|it|Non trovo le chiavi di casa.
+palabra-si|es|Sí.
+palabra-vale|es|Vale.
+palabra-ok|es|Ok.
+palabra-claro|es|Claro.
+palabra-perfecto|es|Perfecto.
+palabra-gracias|es|Gracias.
+palabra-si-it|it|Sì.
+palabra-va-bene|it|Va bene.
+palabra-thank-you|en|Thank you.

@@ -1,0 +1,14 @@
+/* Pegar el último dictado (F3a): la fila de Ajustes y sus avisos (it) */
+"paste.title" = "Incolla l'ultima dettatura";
+"paste.help" = "Con questa scorciatoia, in qualsiasi app, viene incollata di nuovo l'ultima dettatura. Gli appunti restano come erano.";
+"paste.listening" = "Premi la combinazione (⌃, ⌥ o ⌘ e un tasto). Esc annulla.";
+"paste.listeningChip" = "Premi la combinazione…";
+"paste.none" = "Nessuna scorciatoia";
+"paste.turnOff" = "Togli scorciatoia";
+"paste.current" = "Scorciatoia attuale: %@";
+"paste.noHistory" = "Non c'è ancora nessuna dettatura da riutilizzare.";
+"paste.reject.key" = "Questo tasto non va bene. Usa una lettera, una cifra o un tasto funzione insieme a ⌃, ⌥ o ⌘.";
+"paste.reject.noModifier" = "Aggiungi ⌃, ⌥ o ⌘: una lettera da sola verrebbe scritta ogni volta che la premi.";
+"paste.reject.reserved" = "%@ è già usata dal sistema o da quasi tutte le app. Prova un'altra combinazione.";
+"paste.reject.dictation" = "Questa combinazione contiene lo stesso tasto con cui detti (%@) e avvierebbe una dettatura. Provane un'altra.";
+"paste.unknownKey" = "tasto %lld";

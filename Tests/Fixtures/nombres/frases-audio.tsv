@@ -1,0 +1,21 @@
+# voz<TAB>frase<TAB>nombres que deben salir bien (separados por «;»). Nombres públicos; vocabulario del usuario vacío.
+Eddy (Español (España))	Migré la base de datos a Supabase y la web a Vercel el lunes.	Supabase;Vercel
+Eddy (Español (España))	Para el estado global uso Zustand y para los estilos Tailwind.	Zustand;Tailwind
+Eddy (Español (España))	Las pruebas las escribo con Playwright y los esquemas con Drizzle.	Playwright;Drizzle
+Eddy (Español (México))	Entra por Tailscale y abre el panel de Grafana.	Tailscale;Grafana
+Eddy (Español (México))	Despliega en Netlify y deja el dominio en Cloudflare.	Netlify;Cloudflare
+Eddy (Español (México))	Guarda los vectores en Pinecone y consulta con Perplexity.	Pinecone;Perplexity
+Eddy (Español (México))	El modelo local corre con Ollama y el otro con Mistral.	Ollama;Mistral
+Eddy (Español (España))	Documenta la infraestructura con Terraform y Kubernetes.	Terraform;Kubernetes
+Eddy (Español (España))	Cobra con Stripe y vende desde Shopify.	Stripe;Shopify
+Eddy (Español (España))	Los contactos están en HubSpot y la automatización en Zapier.	HubSpot;Zapier
+Eddy (Español (México))	Agenda la llamada por Calendly y deja las notas en Notion.	Calendly;Notion
+Eddy (Español (México))	El diseño está en Figma y el componente en Svelte.	Figma;Svelte
+Eddy (Español (España))	Usa Raycast para abrir Cursor más rápido.	Raycast;Cursor
+Eddy (Español (España))	El esquema lo genero con Prisma sobre Postgres.	Prisma;Postgres
+Eddy (Inglés (EE. UU.))	We moved the database to Supabase and the site to Vercel.	Supabase;Vercel
+Eddy (Inglés (EE. UU.))	Our voices come from ElevenLabs and the routing goes through OpenRouter.	ElevenLabs;OpenRouter
+Eddy (Inglés (EE. UU.))	She wrote the tests in Playwright and styled it with Tailwind.	Playwright;Tailwind
+Eddy (Inglés (EE. UU.))	Sign in through Tailscale and open Grafana.	Tailscale;Grafana
+Eddy (Inglés (EE. UU.))	Deploy it with Terraform on Kubernetes.	Terraform;Kubernetes
+Eddy (Inglés (EE. UU.))	We keep the cache in Redis behind Nginx.	Redis;Nginx

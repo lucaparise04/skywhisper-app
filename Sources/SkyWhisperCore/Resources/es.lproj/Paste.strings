@@ -1,0 +1,14 @@
+/* Pegar el último dictado (F3a): la fila de Ajustes y sus avisos (es) */
+"paste.title" = "Pegar el último dictado";
+"paste.help" = "Con este atajo, en cualquier app, se pega otra vez lo último que dictaste. Tu portapapeles queda como estaba.";
+"paste.listening" = "Pulsa la combinación (⌃, ⌥ o ⌘ y una tecla). Esc cancela.";
+"paste.listeningChip" = "Pulsa la combinación…";
+"paste.none" = "Sin atajo";
+"paste.turnOff" = "Quitar atajo";
+"paste.current" = "Atajo actual: %@";
+"paste.noHistory" = "No hay ningún dictado para pegar todavía.";
+"paste.reject.key" = "Esa tecla no vale. Usa una letra, una cifra o una tecla de función junto con ⌃, ⌥ o ⌘.";
+"paste.reject.noModifier" = "Añade ⌃, ⌥ o ⌘: una letra sola se escribiría cada vez que la pulses.";
+"paste.reject.reserved" = "%@ ya lo usa el sistema o casi todas las apps. Prueba con otra combinación.";
+"paste.reject.dictation" = "Esa combinación lleva la misma tecla que dictas (%@) y empezaría un dictado. Prueba con otra.";
+"paste.unknownKey" = "tecla %lld";

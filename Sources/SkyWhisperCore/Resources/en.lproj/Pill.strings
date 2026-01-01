@@ -1,0 +1,11 @@
+/* La píldora flotante: estados y avisos (en) */
+"pill.pace" = "%1$@ · %2$lld wpm";
+"pill.learned" = "Learned";
+"pill.handsFree" = "Hands-free · Esc cancels";
+"pill.transcribing" = "Transcribing…";
+"pill.pastedWord" = "Pasted";
+"pill.clipboardChanged" = "your clipboard changed";
+"pill.noSpeech" = "I didn't hear you";
+"pill.checkMic" = "Check the microphone";
+"pill.secureField" = "Secure field";
+"pill.notPasted" = "not pasted";

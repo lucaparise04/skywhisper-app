@@ -1,0 +1,8 @@
+/* Avisos del dictado que salen en la píldora (P5F3b) (it) */
+"dictation.err.disk" = "Impossibile salvare l'audio: controlla lo spazio sul disco";
+"dictation.err.mic" = "Impossibile aprire il microfono";
+"dictation.err.queueFull" = "Coda piena: l'audio resta nella Libreria";
+"dictation.err.busy" = "Occupato: l'audio resta nella Libreria";
+"dictation.err.clipboard" = "I tuoi appunti sono troppo grandi per essere salvati: non ho incollato il testo per non perderli. La dettatura è nella Libreria";
+"dictation.err.paste" = "Incollaggio non riuscito";
+"dictation.retrying" = "Riavvio del motore…";

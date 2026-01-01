@@ -1,0 +1,23 @@
+/* F2: Mis idiomas (Estilo) y el idioma de cada dictado en la Biblioteca. */
+"f2.mylang.title" = "Mis idiomas";
+"f2.mylang.subtitle" = "SkyWhisper reconoce solo el idioma de cada dictado entre estos, y también si cambias de uno a otro a media frase. Nunca traduce.";
+"f2.mylang.add" = "Añadir idioma";
+"f2.mylang.remove" = "Quitar %@";
+"f2.mylang.last" = "Tiene que quedar al menos un idioma.";
+"f2.lib.language" = "Idioma: %@";
+"f2.lang.es" = "Español";
+"f2.lang.it" = "Italiano";
+"f2.lang.en" = "Inglés";
+"f2.lang.fr" = "Francés";
+"f2.lang.de" = "Alemán";
+"f2.lang.pt" = "Portugués";
+"f2.lang.ca" = "Catalán";
+"f2.lang.nl" = "Neerlandés";
+"f2.lang.pl" = "Polaco";
+"f2.lang.ro" = "Rumano";
+"f2.lang.ru" = "Ruso";
+"f2.lang.sv" = "Sueco";
+"f2.lang.tr" = "Turco";
+"f2.lang.uk" = "Ucraniano";
+"f2.lang.ja" = "Japonés";
+"f2.lang.zh" = "Chino";

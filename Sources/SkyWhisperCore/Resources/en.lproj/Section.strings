@@ -1,0 +1,7 @@
+/* The six sections of the main window (AppSection). */
+"section.home" = "Home";
+"section.library" = "Library";
+"section.dictionary" = "Dictionary";
+"section.style" = "Style";
+"section.settings" = "Settings";
+"section.logs" = "Logs";

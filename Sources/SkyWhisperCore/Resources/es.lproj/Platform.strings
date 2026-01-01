@@ -1,0 +1,11 @@
+/* Permisos de macOS, micrófono y rótulos del icono de la barra (es) */
+"platform.permission.accessibility" = "Accesibilidad";
+"platform.permission.inputMonitoring" = "Monitorización de entrada";
+"platform.permission.microphone" = "Micrófono";
+"platform.mic.noDevice" = "No hay micrófono conectado";
+"platform.mic.notAuthorized" = "Falta el permiso de Micrófono";
+"platform.mic.lost" = "Se perdió el micrófono: se usará lo grabado";
+"platform.tray.recording" = "SkyWhisper escuchando";
+"platform.tray.processing" = "SkyWhisper transcribiendo";
+"platform.tray.error" = "SkyWhisper: error en el último dictado";
+"platform.tray.inserted" = "SkyWhisper: último dictado insertado";

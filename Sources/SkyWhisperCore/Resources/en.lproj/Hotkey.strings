@@ -1,0 +1,12 @@
+/* Teclas de dictado: nombres, motivos de rechazo y avisos (HotkeyCapture, HotkeyName) (en) */
+"hotkey.side.right" = "right";
+"hotkey.side.left" = "left";
+"hotkey.yours" = "your key";
+"hotkey.numbered" = "Key %lld";
+"hotkey.reject.letter" = "A letter, a number or a symbol on its own won't work: it would be typed every time you dictate. Choose ⌘, ⌥, ⌃, ⇧, fn or a function key (F1 to F20).";
+"hotkey.reject.capsLock" = "Caps Lock won't work: it stays on. Choose ⌘, ⌥, ⌃, ⇧, fn or a function key (F1 to F20).";
+"hotkey.advice.otherApp" = "Another dictation app may also use ⌘ right. If you have one open on this Mac, both would paste.";
+"hotkey.advice.fn" = "macOS uses fn for the emoji picker and system dictation. If they appear when you dictate, change it in System Settings › Keyboard.";
+"hotkey.advice.sideModifier" = "You use this key in shortcuts (⌘C, ⇧ for capitals): the pill would pop up while you type. A right-hand one is better.";
+"hotkey.advice.functionKey" = "%@ also does system things (brightness, volume) and things in each app. F13 to F20 almost never do.";
+"hotkey.advice.reaches" = "The function key still reaches the app in front of you.";

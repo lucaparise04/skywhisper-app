@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkyWhisper · Primera vez · Prima volta · First time</title>
+<style>
+:root{color-scheme:light dark;--fg:#16202e;--bg:#f6f8fb;--card:#fff;--line:#d6dde8;--acc:#2f6fed}
+@media(prefers-color-scheme:dark){:root{--fg:#e8eef8;--bg:#10151d;--card:#18202b;--line:#2a3646;--acc:#6aa0ff}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:var(--fg);background:var(--bg)}
+main{max-width:720px;margin:0 auto;padding:40px 22px 64px}h1{font-size:28px;margin:0 0 6px}p.lead{margin:0 0 24px;opacity:.8}
+.lang,.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 14px;cursor:pointer}
+button[aria-pressed=true],button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 14px}
+ol{margin:8px 0 0;padding-left:22px}li{margin:6px 0}kbd,b.m{font:600 .92em ui-monospace,Menlo,monospace;background:rgba(127,127,127,.15);border-radius:6px;padding:1px 6px}
+[hidden]{display:none!important}.note{font-size:14px;opacity:.75}
+</style></head><body><main>
+<h1>SkyWhisper</h1>
+<div class="lang" id="lang"><button data-l="es">Español</button><button data-l="it">Italiano</button><button data-l="en">English</button></div>
+
+<section data-l="es"><p class="lead">La primera vez, macOS pregunta si quieres abrir una app que no viene de la App Store. Es normal: SkyWhisper no lleva la firma de pago de Apple. Haz esto una sola vez.</p>
+<div class="card"><b>1 · Instala</b><ol><li>Arrastra <b class="m">SkyWhisper</b> a la carpeta <b class="m">Aplicaciones</b> de esta ventana.</li><li>Abre SkyWhisper desde Aplicaciones. macOS dirá que no puede verificarla: cierra ese aviso.</li></ol></div></section>
+<section data-l="it" hidden><p class="lead">La prima volta, macOS chiede se vuoi aprire un'app che non arriva dall'App Store. È normale: SkyWhisper non ha la firma a pagamento di Apple. Fallo una sola volta.</p>
+<div class="card"><b>1 · Installa</b><ol><li>Trascina <b class="m">SkyWhisper</b> nella cartella <b class="m">Applicazioni</b> di questa finestra.</li><li>Apri SkyWhisper da Applicazioni. macOS dirà che non può verificarla: chiudi l'avviso.</li></ol></div></section>
+<section data-l="en" hidden><p class="lead">The first time, macOS asks whether you want to open an app that doesn't come from the App Store. That's expected: SkyWhisper doesn't carry Apple's paid signature. You only do this once.</p>
+<div class="card"><b>1 · Install</b><ol><li>Drag <b class="m">SkyWhisper</b> onto the <b class="m">Applications</b> folder in this window.</li><li>Open SkyWhisper from Applications. macOS will say it can't verify it: dismiss that message.</li></ol></div></section>
+
+<div class="tabs" id="tabs" role="tablist"><button data-v="14">macOS 14</button><button data-v="15">macOS 15</button><button data-v="26">macOS 26</button><button data-v="27">macOS 27</button></div>
+
+<div data-l="es"><p class="note pick">Elige tu versión de macOS en las pestañas de arriba (menú Apple › Acerca de este Mac) y aquí verás los pasos que le corresponden.</p><div class="card" data-v="14"><b>2 · Ábrela (macOS 14 Sonoma)</b><ol><li>En el Finder, abre <b class="m">Aplicaciones</b>.</li><li>Pulsa <kbd>Control</kbd> y haz clic sobre SkyWhisper › <b class="m">Abrir</b>.</li><li>En el aviso, pulsa <b class="m">Abrir</b>.</li></ol><p class="note">Otra forma: Ajustes del Sistema › Privacidad y seguridad › <b class="m">Abrir igualmente</b>.</p></div>
+<div class="card" data-v="other"><b>2 · Ábrela (macOS <span class="v"></span>)</b><ol><li>Abre <b class="m">Ajustes del Sistema</b> › <b class="m">Privacidad y seguridad</b>.</li><li>Baja hasta <b class="m">Seguridad</b> y pulsa <b class="m">Abrir igualmente</b> junto a SkyWhisper.</li><li>Escribe tu contraseña si te la pide y pulsa <b class="m">Abrir</b>.</li></ol><p class="note">El botón aparece solo después de intentar abrir la app y está disponible durante aproximadamente una hora. Si no lo ves, vuelve a abrir SkyWhisper e inténtalo otra vez.</p></div>
+<p class="note">Si SkyWhisper te pide «mover a Aplicaciones», hazlo y ábrela de nuevo desde allí. Después te guiará paso a paso.</p></div>
+
+<div data-l="it" hidden><p class="note pick">Scegli la tua versione di macOS nelle schede qui sopra (menu Apple › Informazioni su questo Mac) e qui vedrai i passaggi giusti.</p><div class="card" data-v="14"><b>2 · Aprila (macOS 14 Sonoma)</b><ol><li>Nel Finder, apri <b class="m">Applicazioni</b>.</li><li>Tieni premuto <kbd>Control</kbd> e fai clic su SkyWhisper › <b class="m">Apri</b>.</li><li>Nell'avviso, premi <b class="m">Apri</b>.</li></ol><p class="note">In alternativa: Impostazioni di Sistema › Privacy e sicurezza › <b class="m">Apri comunque</b>.</p></div>
+<div class="card" data-v="other"><b>2 · Aprila (macOS <span class="v"></span>)</b><ol><li>Apri <b class="m">Impostazioni di Sistema</b> › <b class="m">Privacy e sicurezza</b>.</li><li>Scorri fino a <b class="m">Sicurezza</b> e premi <b class="m">Apri comunque</b> accanto a SkyWhisper.</li><li>Inserisci la password se richiesta e premi <b class="m">Apri</b>.</li></ol><p class="note">Il pulsante compare solo dopo aver provato ad aprire l'app ed è disponibile per circa un'ora. Se non lo vedi, riapri SkyWhisper e riprova.</p></div>
+<p class="note">Se SkyWhisper ti chiede di «spostarla in Applicazioni», fallo e riaprila da lì. Poi ti guiderà passo dopo passo.</p></div>
+
+<div data-l="en" hidden><p class="note pick">Choose your macOS version in the tabs above (Apple menu › About This Mac) and the steps for it will show here.</p><div class="card" data-v="14"><b>2 · Open it (macOS 14 Sonoma)</b><ol><li>In the Finder, open <b class="m">Applications</b>.</li><li>Hold <kbd>Control</kbd> and click SkyWhisper › <b class="m">Open</b>.</li><li>In the prompt, click <b class="m">Open</b>.</li></ol><p class="note">Alternatively: System Settings › Privacy &amp; Security › <b class="m">Open Anyway</b>.</p></div>
+<div class="card" data-v="other"><b>2 · Open it (macOS <span class="v"></span>)</b><ol><li>Open <b class="m">System Settings</b> › <b class="m">Privacy &amp; Security</b>.</li><li>Scroll to <b class="m">Security</b> and click <b class="m">Open Anyway</b> next to SkyWhisper.</li><li>Enter your password if asked, then click <b class="m">Open</b>.</li></ol><p class="note">The button only appears after you try to open the app, and stays available for about an hour. If you don't see it, open SkyWhisper again and retry.</p></div>
+<p class="note">If SkyWhisper asks you to move it to Applications, do so and open it again from there. It will then guide you step by step.</p></div>
+
+<script>
+(function(){var L=document.querySelectorAll('[data-l]'),buttons=document.querySelectorAll('#lang button'),T=document.querySelectorAll('#tabs button');
+function lang(l){document.documentElement.lang=l;L.forEach(function(e){if(e.parentNode.id==='lang')return;e.hidden=e.getAttribute('data-l')!==l});buttons.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)})}
+function ver(v){T.forEach(function(b){b.setAttribute('aria-selected',b.dataset.v===v)});document.querySelectorAll('.card[data-v]').forEach(function(c){c.hidden=!v||((v==='14')?c.dataset.v!=='14':c.dataset.v!=='other')});document.querySelectorAll('.v').forEach(function(s){s.textContent=v});document.querySelectorAll('.pick').forEach(function(p){p.hidden=!!v})}
+buttons.forEach(function(b){b.onclick=function(){lang(b.dataset.l)}});T.forEach(function(b){b.onclick=function(){ver(b.dataset.v)}});
+var n=(navigator.language||'es').slice(0,2);lang(['es','it','en'].indexOf(n)>=0?n:'en');ver('')})();
+</script></main></body></html>

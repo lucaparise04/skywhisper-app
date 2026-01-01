@@ -1,0 +1,15 @@
+/* Ventana principal: barra lateral, avisos, estado del menú y rótulos de accesibilidad (en) */
+"app.state.listeningFree" = "Listening (hands-free)";
+"app.state.listening" = "Listening";
+"app.state.processing" = "Processing";
+"app.state.secureInput" = "Secure field: nothing was pasted";
+"app.sidebar.missingPermission" = "A permission is missing";
+"app.sidebar.notice" = "There is a notice";
+"app.sidebar.ready" = "Ready: %@";
+"app.sidebar.a11y" = "SkyWhisper, %@. Go to Home";
+"app.otherApp" = "the other app";
+"app.notice.dismiss" = "Got it";
+"app.notice.hide" = "Dismiss the notice";
+"app.search.clear" = "Clear the search";
+"app.audio.position" = "Audio position";
+"app.audio.percent" = "%lld percent";

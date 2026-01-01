@@ -1,0 +1,12 @@
+/* Teclas de dictado: nombres, motivos de rechazo y avisos (HotkeyCapture, HotkeyName) (it) */
+"hotkey.side.right" = "destro";
+"hotkey.side.left" = "sinistro";
+"hotkey.yours" = "il tuo tasto";
+"hotkey.numbered" = "Tasto %lld";
+"hotkey.reject.letter" = "Una lettera, un numero o un simbolo da soli non vanno bene: verrebbero scritti ogni volta che detti. Scegli ⌘, ⌥, ⌃, ⇧, fn o un tasto funzione (da F1 a F20).";
+"hotkey.reject.capsLock" = "Bloc Maiusc non va bene: resta attivato. Scegli ⌘, ⌥, ⌃, ⇧, fn o un tasto funzione (da F1 a F20).";
+"hotkey.advice.otherApp" = "Anche un'altra app di dettatura può usare ⌘ destro. Se ne hai una aperta su questo Mac, incollerebbero entrambe.";
+"hotkey.advice.fn" = "macOS usa fn per il selettore emoji e per la dettatura di sistema. Se compaiono mentre detti, cambialo in Impostazioni di Sistema › Tastiera.";
+"hotkey.advice.sideModifier" = "Questo tasto lo usi nelle scorciatoie (⌘C, ⇧ per le maiuscole): la pillola salterebbe fuori mentre scrivi. Meglio uno di destra.";
+"hotkey.advice.functionKey" = "%@ fa anche cose di sistema (luminosità, volume) e di ogni app. Da F13 a F20 quasi mai.";
+"hotkey.advice.reaches" = "Il tasto funzione continua ad arrivare all'app che hai davanti.";

@@ -1,6 +1,6 @@
 # Arquitectura de SkyWhisper
 
-> Para quien quiere entender o tocar el código. Si solo quieres usar la app, lee el [README](../README.es.md).
+> Para quien quiere entender o tocar el código. Si solo quieres usar la app, lee el [README](../README.md).
 
 SkyWhisper es una app nativa de macOS (Swift, sin `.xcodeproj`: un paquete de Swift Package Manager) que vive en la barra de menú. Dicta en
 cualquier app: mantienes una tecla, hablas, sueltas, y el texto limpio se pega donde está el cursor. La transcripción y la limpieza son locales.

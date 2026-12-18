@@ -28,6 +28,30 @@ Es gratuita y su código es abierto, con licencia MIT. La creó Luca Parise (mir
   diccionario, estilo de la limpieza, ajustes y registro de funcionamiento.
 - **Arranca sola al encender**, si quieres, y puedes cambiar la tecla del dictado.
 
+## Cómo se ve
+
+**Inicio: listo para dictar, con tu día de un vistazo**
+
+![Inicio: listo para dictar, con tu día de un vistazo](docs/capturas/inicio-es.png)
+
+**La píldora mientras hablas**
+
+![La píldora mientras hablas](docs/capturas/pildora-escuchando-es.png)
+
+**Biblioteca: todos tus dictados, con su audio y lo que se limpió**
+
+![Biblioteca: todos tus dictados, con su audio y lo que se limpió](docs/capturas/biblioteca-es.png)
+
+**Diccionario: palabras y reemplazos que aprende de tus correcciones**
+
+![Diccionario: palabras y reemplazos que aprende de tus correcciones](docs/capturas/dic-reemplazos-es.png)
+
+**Bienvenida: trae tus datos de WhisperMax en un paso**
+
+![Bienvenida: trae tus datos de WhisperMax en un paso](docs/capturas/importar-whispermax-es.png)
+
+*Capturas hechas con la propia app y con datos de ejemplo.*
+
 ## Por qué existe
 
 SkyWhisper nació para dictar a diario en español, italiano e inglés con tres ideas fijas:

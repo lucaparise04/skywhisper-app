@@ -28,6 +28,30 @@ Tutto il riconoscimento vocale e la pulizia del testo avvengono **sul tuo Mac**:
   dizionario, stile della pulizia, impostazioni e registro di funzionamento.
 - **Parte da sola all'accensione**, se lo vuoi, e puoi cambiare il tasto della dettatura.
 
+## Come si presenta
+
+**Home: pronta a dettare, con la tua giornata a colpo d'occhio**
+
+![Home: pronta a dettare, con la tua giornata a colpo d'occhio](docs/capturas/inicio-it.png)
+
+**La pillola mentre parli**
+
+![La pillola mentre parli](docs/capturas/pildora-escuchando-it.png)
+
+**Libreria: tutte le tue dettature, con il loro audio e cosa è stato pulito**
+
+![Libreria: tutte le tue dettature, con il loro audio e cosa è stato pulito](docs/capturas/biblioteca-it.png)
+
+**Dizionario: parole e sostituzioni che impara dalle tue correzioni**
+
+![Dizionario: parole e sostituzioni che impara dalle tue correzioni](docs/capturas/dic-reemplazos-it.png)
+
+**Benvenuto: porta i tuoi dati da WhisperMax in un passo**
+
+![Benvenuto: porta i tuoi dati da WhisperMax in un passo](docs/capturas/importar-whispermax-it.png)
+
+*Schermate fatte con l'app stessa e con dati di esempio.*
+
 ## Perché esiste
 
 SkyWhisper nasce per dettare ogni giorno in spagnolo, italiano e inglese, con tre idee fisse:

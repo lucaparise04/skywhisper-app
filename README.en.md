@@ -28,6 +28,30 @@ It is free and its code is open, under the MIT license. It was created by Luca P
   dictionary, clean-up style, settings and an activity log.
 - **It can start by itself when you turn on your Mac**, if you want, and you can change the dictation key.
 
+## What it looks like
+
+**Home: ready to dictate, with your day at a glance**
+
+![Home: ready to dictate, with your day at a glance](docs/capturas/inicio-en.png)
+
+**The pill while you speak**
+
+![The pill while you speak](docs/capturas/pildora-escuchando-en.png)
+
+**Library: all your dictations, with their audio and what was cleaned**
+
+![Library: all your dictations, with their audio and what was cleaned](docs/capturas/biblioteca-en.png)
+
+**Dictionary: words and replacements it learns from your corrections**
+
+![Dictionary: words and replacements it learns from your corrections](docs/capturas/dic-reemplazos-en.png)
+
+**Welcome: bring your data from WhisperMax in one step**
+
+![Welcome: bring your data from WhisperMax in one step](docs/capturas/importar-whispermax-en.png)
+
+*Screenshots taken with the app itself, using sample data.*
+
 ## Why it exists
 
 SkyWhisper was born to dictate every day in Spanish, Italian and English, with three fixed ideas:

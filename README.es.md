@@ -62,6 +62,21 @@ Puedes traer a SkyWhisper lo que ya tienes hecho en WhisperMax. Está dentro de 
 3. Marca lo que quieras traer y pulsa **Traer**. Deja SkyWhisper abierta hasta que termine.
 4. Lee el resumen: lo que entró, lo que ya estaba y lo que no se pudo traer. Cada parte entra entera o no entra.
 
+**Con tu Claude Code (opcional)**
+
+Si usas Claude Code, puedes pedirle que lo haga contigo. Copia y pega este mensaje:
+
+```text
+Quiero pasarme de WhisperMax a SkyWhisper en este Mac sin perder nada. Hazlo tú de principio a fin y explícame cada paso en palabras simples.
+1. Comprueba que el Mac sirve: chip Apple (M1 o posterior), macOS 14 o posterior y al menos 5 GB libres. Si algo no cumple, para y dímelo.
+2. Lee la portada de https://github.com/lucaparise04/skywhisper-app, sobre todo «¿Vienes de WhisperMax?», y sigue exactamente esos pasos.
+3. Antes de nada, haz una copia de seguridad de ~/Library/Application Support/WhisperMax/ en una carpeta nueva de mi Escritorio. No escribas, no muevas y no borres nada dentro de la carpeta de WhisperMax, y no leas el Llavero.
+4. Descarga el instalable de https://github.com/lucaparise04/skywhisper-app/releases/tag/v0.1.0, comprueba su huella con el archivo .sha256 que lo acompaña y ayúdame a instalarlo en Aplicaciones.
+5. Ábrela y guíame en la bienvenida: los permisos (Micrófono, Accesibilidad y Monitorización de entrada) los doy yo; tú dime dónde hacer clic. En el último paso, que pulse «Traer mis datos de WhisperMax» y léeme las cifras de la vista previa antes de traer.
+6. Comprueba que llegó todo: compara las cifras del resumen final con las de la vista previa y dímelas.
+7. Cuando yo confirme que SkyWhisper dicta bien, cierra WhisperMax con «Salir de WhisperMax» y, si está en los Ítems de inicio, quítala de ahí. No la desinstales: eso lo decido yo.
+```
+
 **Lo que conviene saber**
 
 - **WhisperMax no se toca.** SkyWhisper trabaja sobre una copia de sus archivos, nunca escribe en su carpeta y no abre su Llavero. Puedes repetirlo cuando quieras: la segunda vez no añade nada.

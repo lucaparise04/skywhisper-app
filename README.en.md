@@ -62,6 +62,21 @@ You can bring into SkyWhisper what you have already built in WhisperMax. It is i
 3. Tick what you want to bring and press **Bring**. Leave SkyWhisper open until it finishes.
 4. Read the summary: what went in, what was already there and what could not be brought. Each part goes in whole or not at all.
 
+**With your Claude Code (optional)**
+
+If you use Claude Code, you can ask it to do this with you. Copy and paste this message:
+
+```text
+I want to move from WhisperMax to SkyWhisper on this Mac without losing anything. Do it from start to finish and explain each step in plain words.
+1. Check that this Mac works: Apple chip (M1 or later), macOS 14 or later and at least 5 GB free. If anything fails, stop and tell me.
+2. Read the page at https://github.com/lucaparise04/skywhisper-app, especially "Coming from WhisperMax?", and follow those steps exactly.
+3. First of all, back up ~/Library/Application Support/WhisperMax/ to a new folder on my Desktop. Do not write, move or delete anything inside the WhisperMax folder, and do not read the Keychain.
+4. Download the installer from https://github.com/lucaparise04/skywhisper-app/releases/tag/v0.1.0, check its fingerprint with the .sha256 file next to it and help me install it in Applications.
+5. Open it and guide me through the welcome: I grant the permissions (Microphone, Accessibility and Input Monitoring) myself; you tell me where to click. On the last step, have me press "Bring my data from WhisperMax" and read me the preview numbers before bringing anything.
+6. Check that everything arrived: compare the numbers in the final summary with the preview and tell me.
+7. When I confirm SkyWhisper dictates well, quit WhisperMax with "Quit WhisperMax" and, if it is in Login Items, remove it from there. Do not uninstall it: that is my call.
+```
+
 **Good to know**
 
 - **WhisperMax is not touched.** SkyWhisper works on a copy of its files, never writes in its folder and does not open its Keychain. You can repeat it whenever you like: the second time it adds nothing.

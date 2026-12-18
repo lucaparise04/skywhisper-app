@@ -62,6 +62,21 @@ Puoi portare in SkyWhisper quello che hai già fatto in WhisperMax. È dentro l'
 3. Spunta quello che vuoi portare e premi **Porta**. Lascia SkyWhisper aperta finché non ha finito.
 4. Leggi il riepilogo: cosa è entrato, cosa c'era già e cosa non si è potuto portare. Ogni parte entra intera o non entra.
 
+**Con il tuo Claude Code (facoltativo)**
+
+Se usi Claude Code, puoi chiedergli di farlo insieme a te. Copia e incolla questo messaggio:
+
+```text
+Voglio passare da WhisperMax a SkyWhisper su questo Mac senza perdere nulla. Fallo tu dall'inizio alla fine e spiegami ogni passo in parole semplici.
+1. Verifica che il Mac vada bene: chip Apple (M1 o successivo), macOS 14 o successivo e almeno 5 GB liberi. Se qualcosa non va, fermati e dimmelo.
+2. Leggi la pagina di https://github.com/lucaparise04/skywhisper-app, soprattutto «Vieni da WhisperMax?», e segui esattamente quei passi.
+3. Prima di tutto, fai una copia di sicurezza di ~/Library/Application Support/WhisperMax/ in una cartella nuova sulla mia Scrivania. Non scrivere, non spostare e non cancellare nulla dentro la cartella di WhisperMax, e non leggere il Portachiavi.
+4. Scarica il programma di installazione da https://github.com/lucaparise04/skywhisper-app/releases/tag/v0.1.0, verifica la sua impronta con il file .sha256 che lo accompagna e aiutami a installarlo in Applicazioni.
+5. Aprila e guidami nel benvenuto: i permessi (Microfono, Accessibilità e Monitoraggio dell'input) li do io; tu dimmi dove cliccare. Nell'ultimo passo, fammi premere «Porta i miei dati da WhisperMax» e leggimi le cifre dell'anteprima prima di portarli.
+6. Verifica che sia arrivato tutto: confronta le cifre del riepilogo finale con quelle dell'anteprima e dimmele.
+7. Quando confermo che SkyWhisper detta bene, chiudi WhisperMax con «Esci da WhisperMax» e, se è negli Elementi di login, toglila da lì. Non disinstallarla: lo decido io.
+```
+
 **Cosa conviene sapere**
 
 - **WhisperMax non viene toccata.** SkyWhisper lavora su una copia dei suoi file, non scrive mai nella sua cartella e non apre il suo Portachiavi. Puoi ripeterlo quando vuoi: la seconda volta non aggiunge nulla.

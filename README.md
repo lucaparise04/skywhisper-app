@@ -1,246 +1,246 @@
 # SkyWhisper
 
-**Detta con la voce su Mac: tieni premuto un tasto, parla, rilascia. Il testo, già pulito, appare dove stai scrivendo.**
+**Dictado por voz para Mac: mantén una tecla, habla, suelta. El texto, ya limpio, aparece donde estás escribiendo.**
 
-🇮🇹 Italiano (questa pagina) · [🇪🇸 Español](README.es.md) · [🇬🇧 English](README.en.md)
+🇪🇸 Español (esta página) · [🇮🇹 Italiano](README.it.md) · [🇬🇧 English](README.en.md)
 
 ---
 
-## Cos'è
+## Qué es
 
-SkyWhisper è un'app per Mac con l'icona nella barra dei menu e, per scelta di progetto, anche con una finestra propria e l'icona nel Dock. La usi in qualsiasi altra app: un messaggio, un'email, un documento, il terminale.
-Tutto il riconoscimento vocale e la pulizia del testo avvengono **sul tuo Mac**: la tua voce non viene mandata a nessun server.
-È gratuita e il suo codice è aperto, con licenza MIT. L'ha creata Luca Parise (vedi «Creata da Luca Parise»).
+SkyWhisper es una app para Mac con icono en la barra de menú y, por diseño, también con ventana propia e icono en el Dock. La usas en cualquier otra app: un mensaje, un correo, un documento, la terminal.
+Todo el reconocimiento de voz y la limpieza del texto ocurren **en tu Mac**: tu voz no se manda a ningún servidor.
+Es gratuita y su código es abierto, con licencia MIT. La creó Luca Parise (mira «Creada por Luca Parise»).
 
-## Cosa fa
+## Qué hace
 
-- **Detta in qualsiasi app.** Tieni premuto il tasto ⌘ destro, parla e rilascia: SkyWhisper incolla il testo nel punto in cui si trova il cursore.
-  Poi rimette negli Appunti quello che avevi copiato prima.
-- **Mani libere.** Tocca due volte il tasto per far partire la registrazione senza tenerlo premuto; toccalo ancora per fermarla.
-  Con **Esc** annulli e non viene incollato nulla. Un tocco involontario, troppo breve, viene ignorato.
-- **Pulisce il testo.** Toglie esitazioni come «eh» o «este» (misurate sulla dettatura in spagnolo; non tutte: «bueno» o «o sea» possono restare, e anche «este» all'inizio della frase) e sistema la punteggiatura, senza rispondere a quello che dici e senza
-  cambiare le tue parole. Per non farti aspettare, la pulizia ha un tempo limite: con il Mac molto occupato può non arrivare in tempo e allora il testo viene incollato senza pulirlo (in una prova con il Mac molto carico, 0 dettature su 30 sono state pulite). Puoi spegnere la pulizia e modificare le sue istruzioni.
-- **Spagnolo, italiano e inglese.** Riconosce da solo la lingua di ogni dettatura tra queste tre.
-- **Ti correggi mentre parli?** Se dici «alle sei, no, alle sette», viene incollato «alle sette».
-- **Il tuo dizionario.** Aggiungi nomi propri e parole tecniche, e le sostituzioni che vuoi: SkyWhisper le applica a ogni dettatura. Se correggi
-  una parola a mano, può ricordarsela.
-- **Una finestra tutta tua.** *Libreria* con tutte le tue dettature (con ricerca, copia, riascolto dell'audio e testo grezzo accanto a quello pulito),
-  dizionario, stile della pulizia, impostazioni e registro di funzionamento.
-- **Parte da sola all'accensione**, se lo vuoi, e puoi cambiare il tasto della dettatura.
+- **Dicta en cualquier app.** Mantén pulsado el ⌘ derecho, habla y suelta: SkyWhisper pega el texto donde está el cursor.
+  Después devuelve al portapapeles lo que habías copiado antes.
+- **Manos libres.** Toca dos veces la tecla para empezar a grabar sin mantenerla; tócala otra vez para parar.
+  Con **Esc** cancelas y no se pega nada. Un toque sin querer, demasiado corto, se ignora.
+- **Limpia el texto.** Quita muletillas como «eh» o «este» (medido sobre dictado en español; no todas: «bueno» u «o sea» pueden quedarse, y «este» al principio de la frase también) y arregla la puntuación, sin contestar a lo que dices y sin
+  cambiar tus palabras. Para no hacerte esperar, la limpieza tiene un plazo: con el Mac muy ocupado puede no llegar a tiempo y entonces se pega el texto sin limpiar (en una prueba con el Mac muy cargado, 0 de 30 dictados se limpiaron). Puedes apagar la limpieza y editar sus instrucciones.
+- **Español, italiano e inglés.** Reconoce solo el idioma de cada dictado entre esos tres.
+- **¿Te rectificas hablando?** Si dices «a las seis, no, a las siete», se pega «a las siete».
+- **Tu diccionario.** Añade nombres propios y términos técnicos, y las sustituciones que quieras: SkyWhisper las aplica en cada dictado. Si corriges
+  una palabra a mano, puede recordarla.
+- **Una ventana propia.** *Biblioteca* con todos tus dictados (con búsqueda, copiar, volver a escuchar el audio y el texto en bruto junto al limpio),
+  diccionario, estilo de la limpieza, ajustes y registro de funcionamiento.
+- **Arranca sola al encender**, si quieres, y puedes cambiar la tecla del dictado.
 
-## Perché esiste
+## Por qué existe
 
-SkyWhisper nasce per dettare ogni giorno in spagnolo, italiano e inglese, con tre idee fisse:
+SkyWhisper nació para dictar a diario en español, italiano e inglés con tres ideas fijas:
 
-- **Tutto sul tuo Mac.** Il riconoscimento vocale e la pulizia del testo girano in locale: nessun server, nessun account, nessuna telemetria.
-- **Nessun limite giornaliero.** Non dipende da un servizio online, quindi non c'è una quota di dettature che si esaurisce.
-- **Gratuito e aperto.** Il codice è qui: puoi leggerlo, compilarlo e modificarlo (licenza MIT).
+- **Todo en tu Mac.** El reconocimiento de voz y la limpieza del texto corren en local: sin servidor, sin cuenta, sin telemetría.
+- **Sin tope diario.** No depende de un servicio en la nube, así que no hay una cuota de dictados que se agote.
+- **Gratis y abierto.** El código está aquí: puedes leerlo, compilarlo y cambiarlo (licencia MIT).
 
-È condiviso perché anche altre persone che dettano ogni giorno possano usarlo e, se già usano WhisperMax, portare con sé quello che hanno già fatto (il dizionario e la cronologia) senza ricominciare da zero.
+Se comparte para que otras personas que dictan a diario puedan usarla y, si ya usan WhisperMax, traigan lo que tienen hecho (su diccionario y su historial) sin empezar de cero.
 
-## Vieni da WhisperMax?
+## ¿Vienes de WhisperMax?
 
-Puoi portare in SkyWhisper quello che hai già fatto in WhisperMax. È dentro l'app stessa: non serve installare altro né scrivere comandi.
+Puedes traer a SkyWhisper lo que ya tienes hecho en WhisperMax. Está dentro de la propia app: no hay que instalar nada más ni escribir órdenes.
 
-**Cosa porta**
+**Qué trae**
 
-- **Il tuo dizionario:** le sostituzioni e le parole che avevi aggiunto. Aggiunge soltanto: quello che SkyWhisper aveva già non viene toccato, e una parola ripetuta entra una volta sola.
-- **La tua istruzione di pulizia**, salvata e **non attivata** (puoi usarla da *Stile*). Viene salvata solo se SkyWhisper non ne aveva una.
-- **La tua cronologia:** il testo di tutte le tue dettature, con data e durata. La durata è quella reale per le dettature di cui si porta l'audio; per le altre resta quella annotata da WhisperMax.
-- **I tuoi audio, se vuoi:** la casella è spenta di fabbrica. Prima di portarli, l'app ti dice quanto occupano e quanto spazio libero hai; se non ci stanno, non li porta.
+- **Tu diccionario:** las sustituciones y las palabras del vocabulario. Solo añade: lo que SkyWhisper ya tenía no se pisa, y una palabra repetida entra una sola vez.
+- **Tu instrucción de limpieza**, guardada y **sin activar** (la puedes usar desde *Estilo*). Solo se guarda si SkyWhisper no tenía una.
+- **Tu historial:** el texto de todos tus dictados, con su fecha y su duración. La duración es la real en los dictados cuyo audio se trae; en los demás se queda la que anotó WhisperMax.
+- **Tus audios, si quieres:** la casilla viene apagada. Antes de traerlos, la app te dice cuánto ocupan y cuánto espacio libre tienes; si no caben, no los trae.
 
-**Cosa non porta**
+**Qué no trae**
 
-- Le tue credenziali di accesso e la tua sessione di WhisperMax: stanno nel Portachiavi del tuo Mac e SkyWhisper non lo legge.
-- Il tuo tasto, la tua pulizia attivata e la posizione della pillola (la barra mobile che appare mentre detti): quello che hai in SkyWhisper non cambia.
-- Le registrazioni che WhisperMax ha salvato senza arrivare a trascriverle (l'anteprima ti dice quante sono; non vengono trascritte) e gli audio la cui durata non corrisponde a quella della loro dettatura.
+- Tu clave de acceso y tu sesión de WhisperMax: viven en el Llavero de tu Mac y SkyWhisper no lo lee.
+- Tu tecla, tu limpieza activada y la posición de la píldora (la barra flotante que aparece al dictar): lo tuyo en SkyWhisper no cambia.
+- Las grabaciones que WhisperMax guardó sin llegar a transcribirlas (la vista previa te dice cuántas son; no se transcriben) ni los audios cuya duración no encaja con la de su dictado.
 
-**Come si fa**
+**Cómo se hace**
 
-1. Installa SkyWhisper (vedi «Come si installa»). Se sul tuo Mac c'è la cartella dei dati di WhisperMax (`~/Library/Application Support/WhisperMax/`), la schermata di benvenuto lo propone nell'ultimo passaggio con il pulsante **«Porta i miei dati da WhisperMax»**. Più tardi, la stessa cosa si trova in *Impostazioni → Dati di WhisperMax*.
-2. Premi il pulsante. SkyWhisper **prima guarda**, senza cambiare nulla, e ti mostra le cifre di ogni parte.
-3. Spunta quello che vuoi portare e premi **Porta**. Lascia SkyWhisper aperta finché non ha finito.
-4. Leggi il riepilogo: cosa è entrato, cosa c'era già e cosa non si è potuto portare. Ogni parte entra intera o non entra.
+1. Instala SkyWhisper (mira «Cómo se instala»). Si en tu Mac está la carpeta de datos de WhisperMax (`~/Library/Application Support/WhisperMax/`), la bienvenida lo ofrece en su último paso con el botón **«Traer mis datos de WhisperMax»**. Más tarde, lo mismo está en *Ajustes → Datos de WhisperMax*.
+2. Pulsa el botón. SkyWhisper **mira primero**, sin cambiar nada, y te enseña las cifras de cada parte.
+3. Marca lo que quieras traer y pulsa **Traer**. Deja SkyWhisper abierta hasta que termine.
+4. Lee el resumen: lo que entró, lo que ya estaba y lo que no se pudo traer. Cada parte entra entera o no entra.
 
-**Con il tuo Claude Code (facoltativo)**
+**Con tu Claude Code (opcional)**
 
-Se usi Claude Code, puoi chiedergli di farlo insieme a te. Copia e incolla questo messaggio:
+Si usas Claude Code, puedes pedirle que lo haga contigo. Copia y pega este mensaje:
 
 ```text
-Voglio passare da WhisperMax a SkyWhisper su questo Mac senza perdere nulla. Fallo tu dall'inizio alla fine e spiegami ogni passo in parole semplici.
-1. Verifica che il Mac vada bene: chip Apple (M1 o successivo), macOS 14 o successivo e almeno 5 GB liberi. Se qualcosa non va, fermati e dimmelo.
-2. Leggi la pagina di https://github.com/lucaparise04/skywhisper-app, soprattutto «Vieni da WhisperMax?», e segui esattamente quei passi.
-3. Prima di tutto, fai una copia di sicurezza di ~/Library/Application Support/WhisperMax/ in una cartella nuova sulla mia Scrivania. Non scrivere, non spostare e non cancellare nulla dentro la cartella di WhisperMax, e non leggere il Portachiavi.
-4. Scarica il programma di installazione da https://github.com/lucaparise04/skywhisper-app/releases/tag/v0.1.0, verifica la sua impronta con il file .sha256 che lo accompagna e aiutami a installarlo in Applicazioni.
-5. Aprila e guidami nel benvenuto: i permessi (Microfono, Accessibilità e Monitoraggio dell'input) li do io; tu dimmi dove cliccare. Nell'ultimo passo, fammi premere «Porta i miei dati da WhisperMax» e leggimi le cifre dell'anteprima prima di portarli.
-6. Verifica che sia arrivato tutto: confronta le cifre del riepilogo finale con quelle dell'anteprima e dimmele.
-7. Quando confermo che SkyWhisper detta bene, chiudi WhisperMax con «Esci da WhisperMax» e, se è negli Elementi di login, toglila da lì. Non disinstallarla: lo decido io.
+Quiero pasarme de WhisperMax a SkyWhisper en este Mac sin perder nada. Hazlo tú de principio a fin y explícame cada paso en palabras simples.
+1. Comprueba que el Mac sirve: chip Apple (M1 o posterior), macOS 14 o posterior y al menos 5 GB libres. Si algo no cumple, para y dímelo.
+2. Lee la portada de https://github.com/lucaparise04/skywhisper-app, sobre todo «¿Vienes de WhisperMax?», y sigue exactamente esos pasos.
+3. Antes de nada, haz una copia de seguridad de ~/Library/Application Support/WhisperMax/ en una carpeta nueva de mi Escritorio. No escribas, no muevas y no borres nada dentro de la carpeta de WhisperMax, y no leas el Llavero.
+4. Descarga el instalable de https://github.com/lucaparise04/skywhisper-app/releases/tag/v0.1.0, comprueba su huella con el archivo .sha256 que lo acompaña y ayúdame a instalarlo en Aplicaciones.
+5. Ábrela y guíame en la bienvenida: los permisos (Micrófono, Accesibilidad y Monitorización de entrada) los doy yo; tú dime dónde hacer clic. En el último paso, que pulse «Traer mis datos de WhisperMax» y léeme las cifras de la vista previa antes de traer.
+6. Comprueba que llegó todo: compara las cifras del resumen final con las de la vista previa y dímelas.
+7. Cuando yo confirme que SkyWhisper dicta bien, cierra WhisperMax con «Salir de WhisperMax» y, si está en los Ítems de inicio, quítala de ahí. No la desinstales: eso lo decido yo.
 ```
 
-**Cosa conviene sapere**
+**Lo que conviene saber**
 
-- **WhisperMax non viene toccata.** SkyWhisper lavora su una copia dei suoi file, non scrive mai nella sua cartella e non apre il suo Portachiavi. Puoi ripeterlo quando vuoi: la seconda volta non aggiunge nulla.
-- **Gli audio e i 30 giorni.** In un'installazione nuova, SkyWhisper conserva l'audio per 30 giorni; per questo, quando porti i dati, **entrano solo gli audio degli ultimi 30 giorni** e il riepilogo conta gli altri. Il testo di **tutte** le tue dettature entra sempre. Se vuoi portare tutti gli audio, scegli «Sempre» in *Impostazioni → Audio salvato* **prima** di portare.
-- **WhisperMax resta aperta e usa lo stesso tasto (⌘ destro).** Se detti con entrambe aperte, il testo viene incollato due volte. Per chiuderla: la sua icona nella barra dei menu → **«Salir de WhisperMax»** (così si chiama quella voce nella sua interfaccia). Se il tuo tasto di SkyWhisper è un altro, non si disturbano. Quando finisce di portare i dati, l'app te lo ricorda.
-- **Elementi login.** Da quello che abbiamo visto nella versione 0.1.3, WhisperMax non si aggiunge da sola a *Impostazioni di Sistema → Generali → Elementi login*. Se l'hai messa tu, toglila da quell'elenco perché non si apra all'accensione del Mac.
-- **Se qualcosa non torna,** non viene toccato nulla: con dati di una versione di WhisperMax che SkyWhisper non capisce, o se WhisperMax stava scrivendo in quel momento, l'app te lo dice e non porta niente a metà.
+- **WhisperMax no se toca.** SkyWhisper trabaja sobre una copia de sus archivos, nunca escribe en su carpeta y no abre su Llavero. Puedes repetirlo cuando quieras: la segunda vez no añade nada.
+- **Los audios y los 30 días.** En una instalación nueva, SkyWhisper conserva el audio 30 días; por eso, al traer, **solo entran los audios de los últimos 30 días** y el resumen cuenta los demás. El texto de **todos** tus dictados entra siempre. Si quieres traer todos los audios, elige «Siempre» en *Ajustes → Audio guardado* **antes** de traer.
+- **WhisperMax sigue abierta y usa la misma tecla (⌘ derecho).** Si dictas con las dos abiertas, el texto se pega dos veces. Para cerrarla: su icono en la barra de menús → **«Salir de WhisperMax»** (así se llama esa opción en su interfaz). Si tu tecla de SkyWhisper es otra, no se pisan. Al terminar de traer, la app te lo recuerda.
+- **Ítems de inicio.** Según lo que vimos en la versión 0.1.3, WhisperMax no se añade sola a *Ajustes del Sistema → General → Ítems de inicio*. Si tú la pusiste ahí, quítala de esa lista para que no se abra al encender el Mac.
+- **Si algo no cuadra,** no se toca nada: con datos de una versión de WhisperMax que SkyWhisper no entiende, o si WhisperMax estaba escribiendo en ese momento, la app te lo dice y no trae nada a medias.
 
-**Cosa è stato provato e cosa no.** Con una WhisperMax inventata di 1.200 dettature e con una copia in sola lettura di una WhisperMax reale (circa 10.000 dettature), è entrato il 100 % delle sostituzioni, delle parole (senza ripetizioni) e della cronologia; ripeterlo non ha aggiunto nulla e la cartella di WhisperMax è rimasta identica, file per file. **Non verificato:** versioni di WhisperMax diverse dalla 0.1.3; macOS 14, 15 e 26; l'avviso «WhisperMax è ancora aperta» con l'app vera aperta (è stato provato con un rilevamento simulato); come si chiama la sua voce di uscita nelle altre lingue di macOS; il pulsante con un clic vero sulla finestra (le schermate sono state provate senza finestra).
+**Qué se probó y qué no.** Con una WhisperMax inventada de 1.200 dictados y con una copia de solo lectura de una WhisperMax real (unos 10.000 dictados), entró el 100 % de las sustituciones, de las palabras (por clave) y del historial; repetirlo no añadió nada y la carpeta de WhisperMax quedó idéntica, archivo por archivo. **No comprobado:** versiones de WhisperMax distintas de la 0.1.3; macOS 14, 15 y 26; el aviso de «WhisperMax sigue abierta» con la app real abierta (se probó con una detección simulada); cómo se llama su opción de salir en otros idiomas de macOS; el botón con un clic real sobre la ventana (las pantallas se probaron sin ventana).
 
-## Cosa serve
+## Qué necesita
 
 | | |
 |---|---|
-| **Mac** | Con **chip Apple Silicon** (M1 o successivi). Non funziona sui Mac con processore Intel. |
-| **macOS** | **14 (Sonoma)** o successivo. Provato su macOS 27; macOS 14, 15 e 26: **non verificato** finora. |
-| **Spazio su disco** | Circa **4,8 GB** liberi in tutto, compresi 0,5 GB di margine: l'app (0,4 GB) e i modelli, la voce (1,6 GB) e la pulizia del testo (2,3 GB). Prima di scaricarli, la schermata di benvenuto richiede **4,4 GB liberi oltre all'app**: i 3,9 GB di modelli più 0,5 GB di margine. Su un Mac con **8 GB di memoria o meno** SkyWhisper usa la *modalità Leggera*: scarica solo la voce (la schermata di benvenuto richiede 2,1 GB liberi oltre all'app, circa 2,5 GB in tutto) e sistema il testo con regole; la pulizia completa è facoltativa. Su un vero Mac da 8 GB: **non verificato**. |
-| **Internet** | Solo **la prima volta**, per scaricare i modelli. Dopo, SkyWhisper funziona anche senza connessione. |
-| **Microfono** | Quello del Mac o quello di cuffie e AirPods. |
+| **Mac** | Con **chip Apple Silicon** (M1 o posteriores). No funciona en Mac con procesador Intel. |
+| **macOS** | **14 (Sonoma)** o posterior. Probado en macOS 27; macOS 14, 15 y 26: **no comprobado** todavía. |
+| **Espacio en disco** | Unos **4,8 GB** libres en total, con 0,5 GB de margen incluidos: la app (0,4 GB) y los modelos, la voz (1,6 GB) y la limpieza del texto (2,3 GB). Antes de bajarlos, la bienvenida exige **4,4 GB libres además de la app**: los 3,9 GB de modelos más 0,5 GB de margen. En un Mac con **8 GB de memoria o menos** SkyWhisper entra en *modo Ligero*: baja solo la voz (la bienvenida exige 2,1 GB libres además de la app, unos 2,5 GB en total) y ordena el texto con reglas; la limpieza completa es opcional. En un Mac de 8 GB real: **no comprobado**. |
+| **Internet** | Solo **la primera vez**, para bajar los modelos. Después, SkyWhisper funciona también sin conexión. |
+| **Micrófono** | El del Mac o el de unos auriculares o AirPods. |
 
-Per ora SkyWhisper è solo per Mac con chip Apple; la versione per Windows è in preparazione (senza data).
+Por ahora SkyWhisper es solo para Mac con chip Apple; la versión para Windows está en preparación (sin fecha).
 
-## Come si installa
+## Cómo se instala
 
-I download sono nella sezione *Releases* di questo repository: <https://github.com/lucaparise04/skywhisper-app/releases>.
+Las descargas están en la sección *Releases* de este repositorio: <https://github.com/lucaparise04/skywhisper-app/releases>.
 
-1. **Scarica** `SkyWhisper-<versione>-arm64.dmg` (circa 90 MB) dell'ultima versione e controlla che sia arrivato intero (vedi «Controllare il download» più sotto).
-2. **Apri il `.dmg` e trascina SkyWhisper nella cartella Applicazioni** (`/Applications`) della stessa finestra. Installala lì e non aprirla dal `.dmg` né da un'altra cartella: in Applicazioni solo un amministratore può cambiarle i file. Nel `.dmg` c'è anche una guida «Prima volta» in italiano, spagnolo e inglese.
-3. **Aprila da Applicazioni.** La prima volta macOS dirà che non può verificarla *(«Apple non ha potuto verificare che SkyWhisper sia privo di software dannoso»)*.
-   È normale: l'app **non è notarizzata da Apple**, perché la notarizzazione richiede un account sviluppatore a pagamento e SkyWhisper è un progetto gratuito.
-   Per aprirla comunque (una volta sola):
-   - **macOS 15 o successivo:** *Impostazioni di Sistema → Privacy e sicurezza*, scorri fino a *Sicurezza* e premi **«Apri comunque»** accanto a SkyWhisper; inserisci la password se richiesta.
-     Il pulsante compare solo dopo aver provato ad aprire l'app ed è disponibile per circa un'ora: se non lo vedi, riapri SkyWhisper e riprova.
-   - **macOS 14 (Sonoma):** tieni premuto Control e fai clic su SkyWhisper → **Apri** → **Apri**. (Oppure lo stesso percorso nelle Impostazioni di Sistema.)
-   - Se SkyWhisper ti chiede di spostarla in Applicazioni, fallo e riaprila da lì.
-   > **Non verificato:** questi passaggi seguono ciò che Apple documenta per ogni versione; non sono ancora stati provati su un Mac reale con macOS 14, 15 o 26.
-4. **La schermata di benvenuto** (sei passaggi) fa il resto: controlla che il tuo Mac vada bene (chip Apple, macOS 14 o successivo, spazio libero), **scarica i modelli** (SkyWhisper si collega a Hugging Face, a `huggingface.co` e alla sua rete di download `*.hf.co`, solo per scaricare i modelli e poi non usa più internet; puoi mettere in pausa, riprendere e passare al passaggio successivo mentre scarica),
-   ti guida nelle **tre autorizzazioni**, ti fa scegliere **il tasto della dettatura** e **provare una dettatura** prima di chiudere. Puoi riaprirla quando vuoi da *Per iniziare…* nel menu della barra.
+1. **Descarga** `SkyWhisper-<versión>-arm64.dmg` (unos 90 MB) de la última versión y comprueba que llegó entera (mira «Comprobar la descarga» más abajo).
+2. **Abre el `.dmg` y arrastra SkyWhisper a la carpeta Aplicaciones** (`/Applications`) de esa misma ventana. Instálala ahí y no la abras desde el `.dmg` ni desde otra carpeta: en Aplicaciones solo un administrador puede cambiarle archivos. En el `.dmg` hay también una guía de «Primera vez» en español, italiano e inglés.
+3. **Ábrela desde Aplicaciones.** La primera vez macOS dirá que no puede verificarla *(«Apple no pudo verificar que SkyWhisper esté libre de software malicioso»)*.
+   Es normal: la app **no está notarizada por Apple**, porque la notarización exige una cuenta de desarrollador de pago y SkyWhisper es un proyecto gratuito.
+   Para abrirla igualmente (una sola vez):
+   - **macOS 15 o posterior:** *Ajustes del Sistema → Privacidad y seguridad*, baja hasta *Seguridad* y pulsa **«Abrir igualmente»** junto a SkyWhisper; escribe tu contraseña si te la pide.
+     El botón aparece solo después de intentar abrir la app y está disponible durante aproximadamente una hora: si no lo ves, vuelve a abrir SkyWhisper e inténtalo otra vez.
+   - **macOS 14 (Sonoma):** pulsa Control y haz clic sobre SkyWhisper → **Abrir** → **Abrir**. (O la misma ruta de Ajustes del Sistema de arriba.)
+   - Si SkyWhisper te pide moverla a Aplicaciones, hazlo y ábrela otra vez desde allí.
+   > **No comprobado:** estos pasos siguen lo que Apple documenta para cada versión; todavía no se han probado en una Mac real con macOS 14, 15 ni 26.
+4. **La bienvenida** (seis pasos) hace el resto: comprueba que tu Mac sirve (chip de Apple, macOS 14 o posterior, espacio libre), **baja los modelos** (SkyWhisper se conecta a Hugging Face, a `huggingface.co` y a su red de descargas `*.hf.co`, solo para bajar los modelos y después no usa internet; puedes pausar, reanudar y seguir con el paso siguiente mientras baja),
+   te guía por los **tres permisos**, te deja elegir **tu tecla de dictado** y **probar un dictado** antes de cerrar. Puedes volver a abrirla cuando quieras con *Primeros pasos…* en el menú de la barra.
 
-**Controllare il download.** Insieme al `.dmg` si scarica un file `.sha256`: è la sua impronta (SHA-256). La stessa somma è scritta nelle note della versione e nel [CHANGELOG.md](CHANGELOG.md), e le tre devono coincidere. Per controllare che il file sia arrivato intero, apri il Terminale nella cartella dei download e scrivi `shasum -a 256 -c SkyWhisper-<versione>-arm64.dmg.sha256`: deve rispondere «OK».
+**Comprobar la descarga.** Con el `.dmg` se descarga un archivo `.sha256`: es su huella (SHA-256). La misma suma está escrita en las notas de la versión y en el [CHANGELOG.md](CHANGELOG.md), y las tres tienen que coincidir. Para comprobar que el archivo llegó entero, abre Terminal en tu carpeta de descargas y escribe `shasum -a 256 -c SkyWhisper-<versión>-arm64.dmg.sha256`: debe contestar «OK».
 
-## Le tre autorizzazioni (e perché servono)
+## Los tres permisos (y por qué hacen falta)
 
-macOS protegge il microfono e il controllo del computer: SkyWhisper deve chiederti tre autorizzazioni. **Le dai tu, una per una**, in
-*Impostazioni di Sistema → Privacy e sicurezza*. Se ne manca una, l'app te lo dice e ti porta alla pagina giusta con un pulsante.
+macOS protege el micrófono y el control del ordenador: SkyWhisper tiene que pedirte tres permisos. **Los das tú, uno por uno**, en
+*Ajustes del Sistema → Privacidad y seguridad*. Si falta alguno, la app te dice cuál y te lleva a la página correcta con un botón.
 
-1. **Microfono** — per ascoltare la tua voce quando tieni premuto il tasto. Il microfono si apre **solo mentre tieni premuto il tasto** e non resta mai aperto in sottofondo.
-2. **Accessibilità** — per **incollare** il testo nell'app in cui stai scrivendo e per **annullare con Esc**. Senza questa autorizzazione SkyWhisper capirebbe cosa dici, ma non potrebbe scriverlo al posto tuo né annullare con Esc.
-3. **Monitoraggio input** — per accorgersi di quando premi **il tasto della dettatura** (⌘ destro), anche mentre lavori in un'altra app. È un'autorizzazione di *solo
-   ascolto*: l'app non può premere tasti per conto tuo con questa autorizzazione, e non salva sul disco quello che scrivi.
-   > Cosa sappiamo e cosa no: il programma riceve i tasti che premi per riconoscere il tasto della dettatura, Esc e le combinazioni con il tasto della dettatura, e tiene in memoria (non su disco) gli ultimi 256 tasti premuti per individuare i guasti. A parte lo scaricamento dei modelli, l'app non ha codice che usi la rete.
-   > Tutto questo è ciò che si legge nel codice: **non l'abbiamo misurato** con uno strumento indipendente.
+1. **Micrófono** — para escuchar tu voz mientras mantienes la tecla. El micrófono se abre **solo mientras mantienes la tecla** y nunca queda abierto de fondo.
+2. **Accesibilidad** — para **pegar** el texto en la app donde escribes y para **cancelar con Esc**. Sin este permiso SkyWhisper entendería lo que dices, pero no podría escribirlo por ti ni cancelar con Esc.
+3. **Monitorización de entrada** — para darse cuenta de cuándo pulsas **la tecla del dictado** (⌘ derecho), aunque estés trabajando en otra app. Es un permiso de *solo
+   escucha*: con él la app no puede pulsar teclas por ti, y no guarda en disco lo que escribes.
+   > Lo que sabemos y lo que no: el programa recibe las teclas que pulsas para reconocer la tecla del dictado, Esc y las combinaciones con la tecla del dictado, y guarda en memoria (no en disco) las últimas 256 pulsaciones para detectar fallos. Aparte de la descarga de los modelos, la app no tiene código que use la red.
+   > Todo eso es lo que se lee en el código: **no lo hemos medido** con un instrumento independiente.
 
-Puoi revocare ognuna di queste autorizzazioni in qualsiasi momento dalle stesse impostazioni di macOS.
+Puedes retirar cualquiera de estos permisos cuando quieras, en los mismos ajustes de macOS.
 
-## Come si usa
+## Cómo se usa
 
-| Gesto | Cosa succede |
+| Gesto | Qué pasa |
 |---|---|
-| Tieni premuto **⌘ destro**, parla, rilascia | Il testo viene incollato dove si trova il cursore |
-| **Doppio tocco** su ⌘ destro | Mani libere: registra finché non lo tocchi ancora |
-| **Esc** (durante la registrazione) | Annulla: non viene incollato nulla |
-| ⌘ destro + un'altra lettera (per esempio ⌘C) | Non registra: le tue scorciatoie funzionano come sempre |
-| Un tocco brevissimo e involontario | Ignorato |
+| Mantén **⌘ derecho**, habla, suelta | El texto se pega donde está el cursor |
+| **Doble toque** en ⌘ derecho | Manos libres: graba hasta que lo vuelvas a tocar |
+| **Esc** (mientras graba) | Cancela: no se pega nada |
+| ⌘ derecho + otra letra (por ejemplo ⌘C) | No graba: tus atajos funcionan como siempre |
+| Un toque brevísimo y sin querer | Se ignora |
 
-Nei campi password e dove macOS attiva l'*inserimento protetto*, SkyWhisper non incolla e te lo dice.
+En los campos de contraseña y donde macOS activa la *entrada segura*, SkyWhisper no pega y te lo dice.
 
-## Privacy: la tua voce non esce dal tuo Mac
+## Privacidad: tu voz no sale de tu Mac
 
-- Il riconoscimento vocale e la pulizia del testo usano **modelli che girano sul tuo Mac**. Il programma che li esegue parte dentro un'area di macOS
-  (*sandbox*) con **l'accesso alla rete bloccato**.
-- L'app **non ha telemetria e non ha account**: nessuno sa che la usi.
-- La rete serve **solo per scaricare i modelli** durante l'installazione, da Hugging Face (`huggingface.co`) e dalla sua rete di download (`*.hf.co`: il download viene reindirizzato lì).
-- I tuoi dati restano nella cartella `~/Library/Application Support/SkyWhisper/`: impostazioni, dizionario, cronologia (un database SQLite) e gli audio delle dettature.
-  **In un'installazione nuova l'audio viene conservato 30 giorni**; nelle impostazioni puoi scegliere 90 o 7 giorni, sempre o mai. Scaduto il periodo l'audio viene eliminato; il testo resta.
-- **Il pacchetto si controlla da solo.** Prima di avviare il motore vocale, l'app installata controlla il sigillo di firma del proprio pacchetto: se qualcuno ha cambiato un file, non lo avvia e te lo dice in *Home*. **Limite:** non protegge da chi sostituisce l'intera app con un'altra firmata con un altro certificato; per questo conviene scaricarla solo da questo repository e installarla in Applicazioni. È stato provato con il motore vero e 6 pacchetti manipolati (tutti e 6 fermati); **non verificato** con l'app intera che si avvia.
-- Per cancellare tutto, usa la disinstallazione dall'app (vedi «Disinstallare»): a mano restano dei residui.
+- El reconocimiento de voz y la limpieza del texto usan **modelos que corren en tu Mac**. El programa que los ejecuta arranca dentro de un área de macOS
+  (*sandbox*) con **el acceso a la red bloqueado**.
+- La app **no tiene telemetría ni cuentas**: nadie sabe que la usas.
+- La red se usa **solo para bajar los modelos** durante la instalación, de Hugging Face (`huggingface.co`) y de su red de descargas (`*.hf.co`: la descarga se redirige allí).
+- Tus datos se quedan en la carpeta `~/Library/Application Support/SkyWhisper/`: ajustes, diccionario, historial (una base de datos SQLite) y los audios de los dictados.
+  **En una instalación nueva el audio se conserva 30 días**; en los ajustes puedes elegir 90 o 7 días, siempre o nunca. Pasado el plazo se borra el audio; el texto se queda.
+- **El paquete se comprueba a sí mismo.** Antes de arrancar el motor de voz, la app instalada comprueba el sello de firma de su propio paquete: si alguien cambió un archivo, no lo arranca y te lo dice en *Inicio*. **Límite:** no protege contra quien sustituya la app entera por otra firmada con otro certificado; por eso conviene descargarla solo de este repositorio e instalarla en Aplicaciones. Se probó con el motor real y 6 paquetes manipulados (los 6 se detuvieron); **no comprobado** con la app entera arrancando.
+- Para borrarlo todo, usa la desinstalación desde la app (mira «Desinstalar»): a mano quedan restos.
 
-## Domande frequenti
+## Preguntas frecuentes
 
-**Funziona senza internet?** Sì, dopo il primo avvio. Serve la rete solo per scaricare i modelli.
+**¿Funciona sin internet?** Sí, después del primer arranque. La red solo hace falta para bajar los modelos.
 
-**Perché macOS dice che non può verificare l'app?** Perché non è notarizzata (vedi «Come si installa»). Il codice sorgente è in questo repository.
+**¿Por qué macOS dice que no puede verificar la app?** Porque no está notarizada (mira «Cómo se instala»). El código fuente está en este repositorio.
 
-**Posso cambiare il tasto?** Sì, nelle impostazioni. Il tasto di fabbrica è ⌘ destro.
+**¿Puedo cambiar la tecla?** Sí, en los ajustes. La tecla de fábrica es ⌘ derecho.
 
-**Incolla anche nelle app strane?** Incolla simulando ⌘V, quindi funziona nelle app che accettano «Incolla». Se un'app non lo accetta, il testo resta comunque nella Libreria.
+**¿Pega también en apps raras?** Pega simulando ⌘V, así que funciona en las apps que aceptan «Pegar». Si una app no lo acepta, el texto queda igualmente en la Biblioteca.
 
-**Mi cancella gli Appunti?** No: copia il testo, incolla e rimette negli Appunti quello che c'era prima.
+**¿Me borra el portapapeles?** No: copia el texto, pega y devuelve al portapapeles lo que había antes.
 
-**Il testo della dettatura esce sbagliato.** Aggiungi la parola al *dizionario*, oppure correggila: SkyWhisper può imparare dalla correzione. Se pensi sia un difetto, apri una segnalazione (vedi sotto).
+**El texto sale mal.** Añade la palabra al *diccionario* o corrígela: SkyWhisper puede aprender de la corrección. Si crees que es un defecto, abre una incidencia (abajo).
 
-**In che lingua è l'interfaccia?** In **spagnolo, italiano o inglese**, secondo la lingua del tuo Mac (la prima della tua lista di lingue che SkyWhisper ha). Se il tuo Mac è in un'altra lingua (francese, tedesco…), l'interfaccia è in inglese. Non c'è un selettore dentro l'app: si cambia con la lingua del Mac oppure, solo per SkyWhisper, in *Impostazioni di Sistema → Generali → Lingua e zona → Applicazioni* (quest'ultimo: **non verificato**). La lingua di **ciò che detti** è un'altra cosa: SkyWhisper la riconosce da solo tra spagnolo, italiano e inglese, o tra quelle che scegli in *Stile → Le mie lingue*.
+**¿En qué idioma está la interfaz?** En **español, italiano o inglés**, según el idioma de tu Mac (el primero de tu lista de idiomas que SkyWhisper trae). Si tu Mac está en otro idioma (francés, alemán…), la interfaz sale en inglés. No hay un selector dentro de la app: se cambia con el idioma del Mac o, solo para SkyWhisper, en *Ajustes del Sistema → General → Idioma y región → Aplicaciones* (esto último: **no comprobado**). El idioma de **lo que dictas** es otra cosa: SkyWhisper lo reconoce solo entre español, italiano e inglés, o entre los que elijas en *Estilo → Mis idiomas*.
 
-**Posso usarla su un Mac Intel?** No: i modelli di voce usano il chip Apple Silicon.
+**¿Puedo usarla en un Mac con Intel?** No: los modelos de voz usan el chip Apple Silicon.
 
-## Aggiornare
+## Actualizar
 
-SkyWhisper **non si aggiorna da sola** e non cerca versioni su internet. Per aggiornare:
+SkyWhisper **no se actualiza sola** y no consulta internet para buscar versiones. Para actualizar:
 
-1. Scarica il `.dmg` della nuova versione da *Releases*.
-2. Chiudi SkyWhisper (menu della barra → *Esci da SkyWhisper*), apri il `.dmg` e trascina SkyWhisper in Applicazioni, **sostituendo** la precedente.
-3. Aprila. Impostazioni, dizionario, cronologia e audio, e i **modelli già scaricati**, restano come erano in `~/Library/Application Support/SkyWhisper/`: non devi scaricare niente di nuovo.
+1. Descarga el `.dmg` de la versión nueva desde *Releases*.
+2. Cierra SkyWhisper (menú de la barra → *Salir de SkyWhisper*), abre el `.dmg` y arrastra SkyWhisper a Aplicaciones, **sustituyendo** la anterior.
+3. Ábrela. Tus ajustes, diccionario, historial y audios, y los **modelos ya descargados**, se quedan como estaban en `~/Library/Application Support/SkyWhisper/`: no hay que bajar nada otra vez.
 
-Se una nuova versione cambia il modo in cui si salvano i dati, SkyWhisper fa prima una copia nella cartella `respaldos` della sua cartella dei dati; dei dati di una versione più recente dell'app non si tocca mai nulla.
+Si una versión nueva cambia cómo se guardan los datos, SkyWhisper hace antes una copia en la carpeta `respaldos` de su carpeta de datos; unos datos de una versión más nueva que la app no se tocan nunca.
 
-**Autorizzazioni.** Tutte le versioni sono firmate con lo stesso certificato, quindi macOS dovrebbe conservare le tre autorizzazioni. L'abbiamo verificato con due compilazioni diverse firmate allo stesso modo (la firma, che è ciò che macOS confronta, è risultata identica); **non l'abbiamo provato con macOS reale**.
-Se dopo l'aggiornamento manca un'autorizzazione, l'app te lo dice: concedila di nuovo in *Impostazioni di Sistema → Privacy e sicurezza*.
+**Permisos.** Todas las versiones se firman con el mismo certificado, así que macOS debería conservar los tres permisos. Lo comprobamos con dos compilaciones distintas firmadas igual (la firma, que es lo que macOS compara, salió idéntica); **no lo hemos probado con macOS real**.
+Si tras actualizar falta un permiso, la app te lo dice: vuelve a darlo en *Ajustes del Sistema → Privacidad y seguridad*.
 
-La versione 0.1.0 **non ha *Verifica aggiornamenti***: ci si aggiorna scaricando la nuova versione da *Releases*, come sopra.
+La versión 0.1.0 **no trae *Buscar actualizaciones***: se actualiza bajando la versión nueva desde *Releases*, como arriba.
 
-## Disinstallare
+## Desinstalar
 
-**Dall'app stessa (l'unico modo che toglie tutto):** *Impostazioni → Disinstalla → «Disinstalla SkyWhisper…»*. La finestra ti mostra, con la dimensione, ciò che viene tolto dalla tua cartella utente: i modelli, le tue dettature e la cronologia con il loro audio, impostazioni, dizionario e registri, le impostazioni salvate dal sistema, le cache, l'apertura all'avvio del Mac e l'app (nel Cestino). Hai:
+**Desde la propia app (la única forma que lo quita todo):** *Ajustes → Desinstalar → «Desinstalar SkyWhisper…»*. El diálogo te enseña, con su tamaño, lo que se quita de tu carpeta de usuario: los modelos, tus dictados e historial con su audio, los ajustes, el diccionario y los registros, las preferencias, las cachés, el arranque al encender el Mac y la app (a la Papelera). Tienes:
 
-- **«Elimina tutto»**, oppure **«Elimina solo i modelli»** (per recuperare spazio; quando riapri l'app, la schermata di benvenuto ti aiuta a scaricarli);
-- una casella **«Conserva le mie dettature e la cronologia»**, che le lascia nella loro cartella nel caso la reinstalli;
-- una casella **«Elimina anche le mie autorizzazioni di SkyWhisper»**; se non la spunti, le autorizzazioni (Microfono, Accessibilità e Monitoraggio input) restano nell'elenco di *Impostazioni di Sistema → Privacy e sicurezza* e li togli tu da lì.
+- **«Quitar todo»**, o **«Quitar solo los modelos»** (para recuperar espacio; cuando abras la app otra vez, la bienvenida te ayuda a bajarlos);
+- una casilla **«Conservar mis dictados e historial»**, que los deja en su carpeta por si la instalas otra vez;
+- una casilla **«Quitar también mis permisos de SkyWhisper»**; si no la marcas, los permisos (Micrófono, Accesibilidad y Monitorización de entrada) quedan en la lista de *Ajustes del Sistema → Privacidad y seguridad* y los quitas tú desde allí.
 
-L'abbiamo provato su una cartella utente di prova: 28 file di SkyWhisper prima e 0 dopo, e la cartella è tornata com'era prima della prima apertura. **Non verificato:** la casella per eliminare le autorizzazioni su un Mac reale.
+Lo probamos sobre una carpeta de usuario de prueba: 28 archivos de SkyWhisper antes y 0 después, y la carpeta quedó como antes de la primera apertura. **No comprobado:** la casilla de quitar permisos sobre un Mac real.
 
-**A mano**, se preferisci:
+**A mano**, si prefieres:
 
-1. Chiudi SkyWhisper dalla barra dei menu.
-2. Trascina **SkyWhisper** dalla cartella Applicazioni nel Cestino.
-3. Per cancellare anche i tuoi dati e i modelli (alcuni GB): trascina nel Cestino la cartella `~/Library/Application Support/SkyWhisper/`.
-   Si apre da Finder con **Vai → Vai alla cartella…** e incollando quel percorso.
-4. **Cosa resta a mano.** Anche se fai i passaggi da 1 a 3, fuori da quella cartella restano questi residui (li toglie la disinstallazione dall'app; per toglierli tu, nel Finder con **Vai → Vai alla cartella…**):
-   - `~/Library/Preferences/com.scalasai.skywhisper.plist` (le impostazioni salvate dal sistema);
-   - `~/Library/Caches/com.scalasai.skywhisper` (cache);
-   - `~/Library/Saved Application State/com.scalasai.skywhisper.savedState` (lo stato delle finestre);
-   - `~/Library/Logs/SkyWhisper` (registri) e, se esistono, `~/Library/HTTPStorages/com.scalasai.skywhisper` e i rapporti di chiusura `SkyWhisper-…` in `~/Library/Logs/DiagnosticReports`;
-   - se hai attivato l'apertura all'avvio del Mac, la sua voce in *Impostazioni di Sistema → Generali → Elementi login* (disattivala prima di eliminare l'app).
+1. Cierra SkyWhisper desde la barra de menú.
+2. Arrastra **SkyWhisper** desde la carpeta Aplicaciones a la Papelera.
+3. Para borrar también tus datos y los modelos (varios GB): arrastra a la Papelera la carpeta `~/Library/Application Support/SkyWhisper/`.
+   Se abre desde el Finder con **Ir → Ir a la carpeta…** pegando esa ruta.
+4. **Lo que queda a mano.** Aunque hagas los pasos 1 a 3, quedan fuera de esa carpeta estos restos (los quita la desinstalación desde la app; para quitarlos tú, en el Finder con **Ir → Ir a la carpeta…**):
+   - `~/Library/Preferences/com.scalasai.skywhisper.plist` (las preferencias);
+   - `~/Library/Caches/com.scalasai.skywhisper` (cachés);
+   - `~/Library/Saved Application State/com.scalasai.skywhisper.savedState` (el estado de las ventanas);
+   - `~/Library/Logs/SkyWhisper` (registros) y, si existen, `~/Library/HTTPStorages/com.scalasai.skywhisper` y los informes de cierre `SkyWhisper-…` de `~/Library/Logs/DiagnosticReports`;
+   - si activaste «arrancar al encender», su entrada en *Ajustes del Sistema → General → Ítems de inicio* (apágala antes de borrar la app).
 
-   Sono pochi file piccoli: in una delle nostre prove una cache dell'app pesava 2,2 MB. **Come lo sappiamo:** l'elenco viene dal codice del disinstallatore; in una cartella utente di prova, senza schermo, l'app non ha creato nulla fuori dalla sua cartella dei dati, quindi questi residui **non sono stati misurati su un Mac reale**.
-5. Facoltativo: in *Impostazioni di Sistema → Privacy e sicurezza* togli SkyWhisper dalle liste di Microfono, Accessibilità e Monitoraggio input.
+   Son pocos archivos pequeños: en una de nuestras pruebas, una caché de la app pesó 2,2 MB. **Cómo lo sabemos:** la lista sale del código del desinstalador; en una carpeta de usuario de prueba, sin pantalla, la app no creó nada fuera de su carpeta de datos, así que estos restos **no los hemos medido en un Mac real**.
+5. Opcional: en *Ajustes del Sistema → Privacidad y seguridad* quita SkyWhisper de las listas de Micrófono, Accesibilidad y Monitorización de entrada.
 
-## Segnalare un problema o chiedere una cosa
+## Avisar de un problema o pedir algo
 
-Apri una segnalazione nella sezione **Issues** di questo repository: ci sono due moduli pronti, uno per gli errori e uno per le idee. Non allegare mai
-audio o testi personali. Per questioni di sicurezza leggi [SECURITY.md](SECURITY.md).
+Abre una incidencia en la sección **Issues** de este repositorio: hay dos formularios listos, uno para errores y otro para ideas. No adjuntes nunca
+audios ni textos personales. Para temas de seguridad lee [SECURITY.md](SECURITY.md).
 
-## Per chi programma
+## Para quien programa
 
-- [docs/CONSTRUIR.md](docs/CONSTRUIR.md) — come compilare e provare l'app (in spagnolo).
-- [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md) — come è fatta (in spagnolo).
-- [CONTRIBUTING.md](CONTRIBUTING.md) — come contribuire (in spagnolo).
-- [CHANGELOG.md](CHANGELOG.md) — cosa cambia in ogni versione (in spagnolo).
-- [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) — i software, i modelli e il carattere tipografico di terzi, con le loro licenze (la stessa lista è anche dentro l'app e il `.dmg`, con i link adattati a quella cartella; non è lo stesso file byte per byte).
+- [docs/CONSTRUIR.md](docs/CONSTRUIR.md) — cómo compilar y probar la app.
+- [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md) — cómo está hecha.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — cómo contribuir.
+- [CHANGELOG.md](CHANGELOG.md) — qué cambia en cada versión.
+- [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) — el software, los modelos y la tipografía de terceros, con sus licencias (la misma lista va también dentro de la app y del `.dmg`, con los enlaces adaptados a esa carpeta; no es el mismo archivo byte a byte).
 
-## Creata da Luca Parise
+## Creada por Luca Parise
 
-SkyWhisper è stata creata da Luca Parise.
+SkyWhisper la creó Luca Parise.
 
 - Instagram: <https://www.instagram.com/lucaparise.ai/>
 - LinkedIn: <https://www.linkedin.com/in/lucaparisesarmiento>
 - GitHub: <https://github.com/lucaparise04>
 
-**Hai un'azienda?** Scalas AI automatizza i processi aziendali con l'intelligenza artificiale: <https://scalasai.com>
+**¿Tienes una empresa?** Scalas AI automatiza procesos de empresa con inteligencia artificial: <https://scalasai.com>
 
-## Licenza
+## Licencia
 
-SkyWhisper è pubblicata con la **licenza MIT** ([LICENSE](LICENSE)): Copyright (c) 2026 Luca Parise.
+SkyWhisper se publica con la **licencia MIT** ([LICENSE](LICENSE)): Copyright (c) 2026 Luca Parise.
 
-**Il marchio.** Il nome «SkyWhisper» e la sua icona non sono coperti dalla licenza MIT (vedi [TRADEMARK.md](TRADEMARK.md)): una versione modificata deve avere un altro nome e un'altra icona.
+**La marca.** El nombre «SkyWhisper» y su icono no están cubiertos por la licencia MIT (mira [TRADEMARK.md](TRADEMARK.md)): una versión modificada debe llevar otro nombre y otro icono.
 
-I componenti di terzi che usa SkyWhisper conservano le loro licenze: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Los componentes de terceros que usa SkyWhisper conservan sus propias licencias: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

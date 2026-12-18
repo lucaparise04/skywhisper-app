@@ -1,6 +1,6 @@
 # Cómo compilar y probar SkyWhisper
 
-> Para quien programa. Si solo quieres usar la app, lee el [README](../README.es.md).
+> Para quien programa. Si solo quieres usar la app, lee el [README](../README.md).
 
 ## Lo que necesitas
 

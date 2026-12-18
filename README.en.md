@@ -2,7 +2,7 @@
 
 **Voice dictation for Mac: hold a key, speak, let go. The text, already cleaned up, appears where you are typing.**
 
-[🇮🇹 Italiano](README.md) · [🇪🇸 Español](README.es.md) · 🇬🇧 English (this page)
+[🇪🇸 Español](README.md) · [🇮🇹 Italiano](README.it.md) · 🇬🇧 English (this page)
 
 ---
 
